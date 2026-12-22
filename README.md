@@ -2,7 +2,7 @@
 
 [Illustrated player guide](docs/Welsh-Fencing-Player-Guide.pdf) · [Derwen Modding downloads](https://github.com/MX5Marc/Derwen-Modding-Downloads/releases)
 
-**Farming Simulator 25 · PC**
+**Mod for Farming Simulator** · FS25 · PC
 
 Follow the contours of a hillside with a Welsh dry stone wall, or put up a three-rail timber fence around a pasture. Build a new boundary from scratch or start with a run that already needs a little work.
 
@@ -25,7 +25,11 @@ Download **`FS25_DM_WelshFencing.zip`** from **Assets**. Keep it zipped in `Docu
 
 Keep the guide outside your mods folder. The four-page **`Welsh-Fencing-Player-Guide.pdf`** covers equipment, controls, gate placement, repairs and collision damage.
 
-*Derwen Modding*
+### Use and sharing
+
+You can play, make private edits and share gameplay videos. Multiplayer use is welcome where supported. Please share the official download link. Get written permission before redistributing files, publishing edits, bundling the mod with a map or reusing scripts or assets. Third-party rights remain in place.
+
+Read the [Derwen Modding Licence v1.0](LICENSE.txt) or see the end of `modDesc.xml` in the ZIP.
 
 ## Source and packaging
 
@@ -62,5 +66,5 @@ The release ZIP uses fixed timestamps and compression. A Git export can have a d
 
 | Download | SHA-256 |
 | --- | --- |
-| `FS25_DM_WelshFencing.zip` | `15f655b67f844fce8484c9f7d6103def3ec9f2770ffc876b3743c097b6092f30` |
-| `Welsh-Fencing-Player-Guide.pdf` | `9aaf56843ea679aa84298308b3132188a866b2705b453a58d2ddb6e933b10231` |
+| `FS25_DM_WelshFencing.zip` | `fad58f6e76d54250e823a24b78d7bb8c6950dfe9bcda96763b53fb268c7dc3ef` |
+| `Welsh-Fencing-Player-Guide.pdf` | `e858b29ede4a58f6ce155f938dbdc1b35b0e159e9f6e60dca1a0031398777c4d` |

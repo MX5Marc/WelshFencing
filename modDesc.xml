@@ -8,21 +8,27 @@
         <fr>Clôtures &amp; Murs Gallois</fr>
     </title>
     <description>
-        <en><![CDATA[Build a three-rail timber fence or a Welsh dry stone wall. Choose a condition in Construction, from sound to broken, or mark out your own line with the survey reel and pegs.
+        <en><![CDATA[Mod for Farming Simulator  |  Derwen Modding Licence v1.0 (modDesc.xml)
+
+Build a three-rail timber fence or a Welsh dry stone wall. Choose a condition in Construction, from sound to broken, or mark out your own line with the survey reel and pegs.
 
 Drive the Derwen DP 200 along the string to put up a timber fence. For tight corners and stone walls, work on foot with the fencing mallet. Bring a pallet of posts or a trailer of stones. Fit a field gate or a wooden stile with the matching kit.
 
 Each section ages separately. Use the mallet to inspect and repair it, brace failing timber or recover materials as you dismantle a run. Press F1 to see the controls for the tool in your hand.
 
 In single-player, Traffic Courtesy can damage the section you hit with a vehicle. To enable this optional feature, choose a speed under Minimum Accident Speed.]]></en>
-        <de><![CDATA[Baue einen Holzzaun mit drei Riegeln oder eine walisische Trockenmauer. Wähle im Baumodus einen Zustand von neu bis verfallen oder stecke den Verlauf mit Pflöcken und Richtschnur ab.
+        <de><![CDATA[Mod for Farming Simulator  |  Derwen Modding Licence v1.0 (modDesc.xml)
+
+Baue einen Holzzaun mit drei Riegeln oder eine walisische Trockenmauer. Wähle im Baumodus einen Zustand von neu bis verfallen oder stecke den Verlauf mit Pflöcken und Richtschnur ab.
 
 Fahre mit dem Derwen DP 200 an der Schnur entlang, um einen Holzzaun zu setzen. An engen Ecken und beim Mauerbau arbeitest du zu Fuß mit dem Zaunhammer. Stelle eine Palette mit Pfählen oder einen Anhänger mit Steinen bereit. Mit dem passenden Bausatz kannst du ein Weidetor oder einen Holzüberstieg einbauen.
 
 Jeder Abschnitt altert einzeln. Mit dem Hammer kannst du ihn prüfen und reparieren, einen instabilen Zaun abstützen oder beim Abbau Material zurückgewinnen. F1 zeigt die Steuerung für das aktuelle Werkzeug.
 
 Im Einzelspieler können Unfälle mit dem optionalen Mod Traffic Courtesy den getroffenen Abschnitt beschädigen. Wähle dafür unter „Minimum Accident Speed“ eine Geschwindigkeit aus.]]></de>
-        <fr><![CDATA[Construisez une clôture à trois traverses ou un mur gallois en pierre sèche. Dans le menu Construction, choisissez un état allant de neuf à délabré, ou tracez vous-même le parcours avec le cordeau et les jalons.
+        <fr><![CDATA[Mod for Farming Simulator  |  Derwen Modding Licence v1.0 (modDesc.xml)
+
+Construisez une clôture à trois traverses ou un mur gallois en pierre sèche. Dans le menu Construction, choisissez un état allant de neuf à délabré, ou tracez vous-même le parcours avec le cordeau et les jalons.
 
 Suivez le cordeau avec le Derwen DP 200 pour poser une clôture en bois. Dans les angles étroits et pour les murs, travaillez à pied avec le maillet. Apportez une palette de piquets ou une remorque de pierres. Posez une barrière ou un échalier en bois avec le kit correspondant.
 
@@ -120,4 +126,56 @@ En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager l
         <storeItem xmlFilename="objects/pallets/fieldGateKit.xml"/>
         <storeItem xmlFilename="objects/pallets/stepStileKit.xml"/>
     </storeItems>
+<!--
+Derwen Modding Licence v1.0
+Mod for Farming Simulator
+
+Copyright (c) Derwen Modding. All rights reserved except as set out below.
+
+Scope
+This licence covers only original material that Derwen Modding has the
+right to license in this mod and its accompanying documentation. It gives
+you a free, non-exclusive licence for the uses below.
+
+What you may do
+- Install and play the mod in Farming Simulator, keep backups and make
+  private edits for your own use.
+- Use the mod in multiplayer where supported, including putting a copy
+  on a server to run the game. Ask players to download their own copies
+  from an official source. This does not authorise a download mirror.
+- Share screenshots, streams, reviews and videos of your gameplay,
+  subject to the applicable GIANTS terms.
+- Link to the official download. A map may list the mod as a separate
+  dependency that players obtain themselves.
+
+What needs prior written permission from Derwen Modding
+- Sharing, distributing, re-uploading or mirroring the mod or its files,
+  even free of charge. This includes repacks, mod packs and server
+  download bundles.
+- Sharing or publishing edited versions, ports, translations, conversions
+  or derivatives. Permission for private edits does not cover sharing them.
+- Including any part of the mod in a map or another project, or extracting,
+  copying or reusing its scripts, code, models, textures, sounds, artwork,
+  configuration or documentation for that purpose.
+- Removing or obscuring credits, copyright notices or this licence.
+  Do not claim someone else's work as your own.
+
+Keep the mod free. Selling the mod, charging for access or otherwise
+exploiting it commercially requires prior written permission from Derwen
+Modding and all other necessary permissions, including those of GIANTS.
+
+Rights that remain in place
+This is an independent mod by Derwen Modding. GIANTS Software retains
+its rights in Farming Simulator. Other creators retain their rights in
+their contributions. Their separate licences, credits and permissions
+continue to apply. This licence does not limit any rights already granted
+to GIANTS, distribution platforms or others. It does not override GIANTS'
+terms, restrict independent work on similar ideas or limit rights and
+exceptions that applicable law does not allow us to exclude.
+
+For permission, contact Derwen Modding through an official mod page.
+Identify the mod, version, files and intended use. Credit alone does
+not replace permission.
+https://derwen-modding.itch.io/
+-->
 </modDesc>
