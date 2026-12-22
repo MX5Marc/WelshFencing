@@ -6,7 +6,7 @@
         <functions>
             <function>$l10n_wf_malletUse</function>
         </functions>
-        <image>store_mallet.dds</image>
+        <image>textures/store/store_mallet.dds</image>
         <price>65</price>
         <lifetime>1000</lifetime>
         <dailyUpkeep>0</dailyUpkeep>
@@ -18,7 +18,7 @@
         <canBeSold>true</canBeSold>
     </storeData>
     <base>
-        <filename>fencingMallet.i3d</filename>
+        <filename>objects/handTools/fencingMallet.i3d</filename>
         <typeDesc>$l10n_wf_mallet</typeDesc>
         <graphics node="graphics" lockFirstPerson="true"/>
         <handNode node="handNode"/>

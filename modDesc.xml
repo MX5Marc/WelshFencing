@@ -30,9 +30,9 @@ Chaque section vieillit à son rythme. Le maillet permet de l’inspecter et de 
 
 En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager la section heurtée. Pour activer les collisions, choisissez une vitesse sous « Minimum Accident Speed ».]]></fr>
     </description>
-    <iconFilename>icon_welshFencing.dds</iconFilename>
+    <iconFilename>textures/icon_welshFencing.dds</iconFilename>
     <multiplayer supported="true"/>
-    <l10n filenamePrefix="l10n"/>
+    <l10n filenamePrefix="l10n/l10n"/>
     <actions>
         <action name="WF_MATERIAL" category="ONFOOT"/>
         <action name="WF_UNDO" category="ONFOOT"/>
@@ -75,22 +75,22 @@ En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager l
         </actionBinding>
     </inputBinding>
     <extraSourceFiles>
-        <sourceFile filename="LinePlan.lua"/>
-        <sourceFile filename="Materials.lua"/>
-        <sourceFile filename="Fencing.lua"/>
-        <sourceFile filename="Openings.lua"/>
-        <sourceFile filename="Snap.lua"/>
-        <sourceFile filename="KitRecovery.lua"/>
-        <sourceFile filename="Alterations.lua"/>
-        <sourceFile filename="BoundaryEvents.lua"/>
-        <sourceFile filename="Ageing.lua"/>
-        <sourceFile filename="Impacts.lua"/>
-        <sourceFile filename="Inspection.lua"/>
-        <sourceFile filename="Markers.lua"/>
-        <sourceFile filename="SurveySave.lua"/>
+        <sourceFile filename="scripts/LinePlan.lua"/>
+        <sourceFile filename="scripts/Materials.lua"/>
+        <sourceFile filename="scripts/Fencing.lua"/>
+        <sourceFile filename="scripts/Openings.lua"/>
+        <sourceFile filename="scripts/Snap.lua"/>
+        <sourceFile filename="scripts/KitRecovery.lua"/>
+        <sourceFile filename="scripts/Alterations.lua"/>
+        <sourceFile filename="scripts/BoundaryEvents.lua"/>
+        <sourceFile filename="scripts/Ageing.lua"/>
+        <sourceFile filename="scripts/Impacts.lua"/>
+        <sourceFile filename="scripts/Inspection.lua"/>
+        <sourceFile filename="scripts/Markers.lua"/>
+        <sourceFile filename="scripts/SurveySave.lua"/>
     </extraSourceFiles>
     <specializations>
-        <specialization name="derwenPostDriver" className="WelshPostDriver" filename="PostDriver.lua"/>
+        <specialization name="derwenPostDriver" className="WelshPostDriver" filename="scripts/PostDriver.lua"/>
     </specializations>
     <vehicleTypes>
         <type name="dpDriver" parent="implement" filename="$dataS/scripts/vehicles/Vehicle.lua">
@@ -99,7 +99,7 @@ En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager l
         </type>
     </vehicleTypes>
     <handToolSpecializations>
-        <specialization name="derwenSurvey" className="WelshSurvey" filename="WelshSurvey.lua"/>
+        <specialization name="derwenSurvey" className="WelshSurvey" filename="scripts/WelshSurvey.lua"/>
     </handToolSpecializations>
     <handToolTypes>
         <type name="surveyReel" parent="base" filename="$dataS/scripts/handTools/HandTool.lua">
@@ -109,15 +109,15 @@ En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager l
             <specialization name="derwenSurvey"/>
         </type>
     </handToolTypes>
-    <fillTypes filename="fillTypes.xml"/>
+    <fillTypes filename="config/fillTypes.xml"/>
     <storeItems>
-        <storeItem xmlFilename="timber.xml"/>
-        <storeItem xmlFilename="cleanWall.xml"/>
-        <storeItem xmlFilename="surveyReel.xml"/>
-        <storeItem xmlFilename="fencingMallet.xml"/>
-        <storeItem xmlFilename="dp200.xml"/>
-        <storeItem xmlFilename="postPallet.xml"/>
-        <storeItem xmlFilename="fieldGateKit.xml"/>
-        <storeItem xmlFilename="stepStileKit.xml"/>
+        <storeItem xmlFilename="objects/fences/timber.xml"/>
+        <storeItem xmlFilename="objects/fences/cleanWall.xml"/>
+        <storeItem xmlFilename="objects/handTools/surveyReel.xml"/>
+        <storeItem xmlFilename="objects/handTools/fencingMallet.xml"/>
+        <storeItem xmlFilename="objects/implements/dp200.xml"/>
+        <storeItem xmlFilename="objects/pallets/postPallet.xml"/>
+        <storeItem xmlFilename="objects/pallets/fieldGateKit.xml"/>
+        <storeItem xmlFilename="objects/pallets/stepStileKit.xml"/>
     </storeItems>
 </modDesc>

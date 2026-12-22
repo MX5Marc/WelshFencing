@@ -12,9 +12,9 @@ WelshFencing = {
     -- A nonzero crossing belongs to the destination peg. A single undo
     -- removes the whole opening. Indices also define the reel's cycle.
     crossings={
-        {id="FIELD_GATE",length=5.6,slope=4,kit="fieldGateKit",fill="WF_GATEKIT",label="fitGate",missing="noGateKit"},
-        {id="FIELD_GATE",length=5.6,slope=4,kit="fieldGateKit",fill="WF_GATEKIT",label="fitGate",missing="noGateKit",reverse=true},
-        {id="STEP_STILE",length=2.2,slope=12,kit="stepStileKit",fill="WF_STILEKIT",label="fitStile",missing="noStileKit"}
+        {id="FIELD_GATE",length=5.6,slope=4,kit="objects/pallets/fieldGateKit",fill="WF_GATEKIT",label="fitGate",missing="noGateKit"},
+        {id="FIELD_GATE",length=5.6,slope=4,kit="objects/pallets/fieldGateKit",fill="WF_GATEKIT",label="fitGate",missing="noGateKit",reverse=true},
+        {id="STEP_STILE",length=2.2,slope=12,kit="objects/pallets/stepStileKit",fill="WF_STILEKIT",label="fitStile",missing="noStileKit"}
     },
     routes={}, revisions={}, pending={}, ready=false, selection=1
 }

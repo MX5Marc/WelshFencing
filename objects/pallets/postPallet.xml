@@ -7,10 +7,10 @@
             <function>$l10n_wf_palletUse</function>
         </functions>
         <specs>
-            <combination xmlFilename="dp200.xml"/>
+            <combination xmlFilename="objects/implements/dp200.xml"/>
             <weight ignore="true"/>
         </specs>
-        <image>store_pallet.dds</image>
+        <image>textures/store/store_pallet.dds</image>
         <price>640</price>
         <allowLeasing>false</allowLeasing>
         <canBeSold>false</canBeSold>
@@ -22,7 +22,7 @@
     </storeData>
     <base>
         <typeDesc>$l10n_wf_pallet</typeDesc>
-        <filename>postPallet.i3d</filename>
+        <filename>objects/pallets/postPallet.i3d</filename>
         <size width="1.13" length="1.86" height="0.82"/>
         <canBeReset>false</canBeReset>
         <components maxMass="850">

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <sounds>
-    <strike file="postImpact.ogg" linkNode="station" innerRadius="4" outerRadius="45">
+    <strike file="sounds/postImpact.ogg" linkNode="station" innerRadius="4" outerRadius="45">
         <volume indoor="0.32" outdoor="0.7"/>
     </strike>
 </sounds>

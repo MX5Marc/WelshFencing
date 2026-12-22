@@ -5,7 +5,7 @@
         <functions>
             <function>$l10n_wf_timberUse</function>
         </functions>
-        <image>store_fence.dds</image>
+        <image>textures/store/store_fence.dds</image>
         <price>28</price>
         <dailyUpkeep>0</dailyUpkeep>
         <lifetime>1000</lifetime>
@@ -22,7 +22,7 @@
         </brush>
     </storeData>
     <base>
-        <filename>timber.i3d</filename>
+        <filename>objects/fences/timber.i3d</filename>
     </base>
     <placement useRandomYRotation="false" useManualYRotation="true">
         <sounds>

@@ -26,7 +26,7 @@ function D:onLoad()
         s[id]=I3DUtil.indexToObject(self.components,id,self.i3dMappings)
     end
     if self.isClient then
-        local file=XMLFile.loadIfExists("dpImpact",W.directory.."impact.xml")
+        local file=XMLFile.loadIfExists("dpImpact",W.directory.."sounds/impact.xml")
         if file then
             s.sound=g_soundManager:loadSampleFromXML(file,"sounds","strike",W.directory,self.components,1,AudioGroup.VEHICLE,self.i3dMappings,self)
             file:delete()

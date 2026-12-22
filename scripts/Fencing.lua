@@ -3,7 +3,7 @@
 local W=WelshFencing
 -- Store registration follows script loading. Resolve on demand and keep the
 -- two native fence parents separate by their full catalogue filenames.
-local catalogue={[W.timber]="timber.xml",[W.stone]="cleanWall.xml"}
+local catalogue={[W.timber]="objects/fences/timber.xml",[W.stone]="objects/fences/cleanWall.xml"}
 local function item(k)
     local file=catalogue[k]
     if file then return g_storeManager:getItemByXMLFilename(W.directory..file) end

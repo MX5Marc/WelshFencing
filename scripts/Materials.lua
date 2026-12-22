@@ -1,10 +1,10 @@
 -- Supply is owned, physical stock. Use the native fill units for mass, save,
 -- full level replication, pallet contents and automatic empty pallet removal.
 local W=WelshFencing
-local palletXML=W.directory.."postPallet.xml"
-local machineXML=W.directory.."dp200.xml"
-local handXML=W.directory.."surveyReel.xml"
-local malletXML=W.directory.."fencingMallet.xml"
+local palletXML=W.directory.."objects/pallets/postPallet.xml"
+local machineXML=W.directory.."objects/implements/dp200.xml"
+local handXML=W.directory.."objects/handTools/surveyReel.xml"
+local malletXML=W.directory.."objects/handTools/fencingMallet.xml"
 
 local function alive(obj)
     return obj and not obj.isDeleted and not obj.markedForDeletion and obj:getIsSynchronized()

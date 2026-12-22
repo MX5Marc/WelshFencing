@@ -6,18 +6,18 @@
   </Asset>
 
   <Files>
-    <File fileId="2" filename="derwen_diffuse.dds"/>
-    <File fileId="3" filename="derwen_normal.dds"/>
-    <File fileId="4" filename="derwen_specular.dds"/>
-    <File fileId="8" filename="gateSteel_diffuse.dds"/>
-    <File fileId="9" filename="gateSteel_normal.dds"/>
-    <File fileId="10" filename="gateSteel_specular.dds"/>
-    <File fileId="14" filename="iron_diffuse.dds"/>
-    <File fileId="15" filename="iron_normal.dds"/>
-    <File fileId="16" filename="iron_specular.dds"/>
-    <File fileId="11" filename="oak_diffuse.dds"/>
-    <File fileId="12" filename="oak_normal.dds"/>
-    <File fileId="13" filename="oak_specular.dds"/>
+    <File fileId="2" filename="../../textures/derwen_diffuse.dds"/>
+    <File fileId="3" filename="../../textures/derwen_normal.dds"/>
+    <File fileId="4" filename="../../textures/derwen_specular.dds"/>
+    <File fileId="8" filename="../../textures/gateSteel_diffuse.dds"/>
+    <File fileId="9" filename="../../textures/gateSteel_normal.dds"/>
+    <File fileId="10" filename="../../textures/gateSteel_specular.dds"/>
+    <File fileId="14" filename="../../textures/iron_diffuse.dds"/>
+    <File fileId="15" filename="../../textures/iron_normal.dds"/>
+    <File fileId="16" filename="../../textures/iron_specular.dds"/>
+    <File fileId="11" filename="../../textures/oak_diffuse.dds"/>
+    <File fileId="12" filename="../../textures/oak_normal.dds"/>
+    <File fileId="13" filename="../../textures/oak_specular.dds"/>
     <File fileId="5" filename="$data/shaders/placeableShader.xml"/>
   </Files>
 

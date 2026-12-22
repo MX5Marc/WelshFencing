@@ -8,9 +8,9 @@
         </functions>
         <specs>
             <neededPower>65</neededPower>
-            <combination xmlFilename="postPallet.xml"/>
+            <combination xmlFilename="objects/pallets/postPallet.xml"/>
         </specs>
-        <image>store_driver.dds</image>
+        <image>textures/store/store_driver.dds</image>
         <price>7250</price>
         <dailyUpkeep>5</dailyUpkeep>
         <lifetime>600</lifetime>
@@ -21,7 +21,7 @@
     </storeData>
     <base>
         <typeDesc>$l10n_wf_type</typeDesc>
-        <filename>dp200.i3d</filename>
+        <filename>objects/implements/dp200.i3d</filename>
         <speedLimit value="5"/>
         <size width="2.17" length="2.08" height="3.18" lengthOffset="-0.24"/>
         <components maxMass="880">

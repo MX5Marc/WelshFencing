@@ -4,20 +4,20 @@
         <fillType name="WF_FENCEPOST" title="$l10n_wf_posts" showOnPriceTable="false" isPalletType="true">
             <physics massPerLiter="10.5" maxPhysicalSurfaceAngle="38"/>
             <economy pricePerLiter="0"/>
-            <image hud="hud_posts.dds"/>
-            <pallet filename="postPallet.xml"/>
+            <image hud="textures/hud/hud_posts.dds"/>
+            <pallet filename="objects/pallets/postPallet.xml"/>
         </fillType>
         <fillType name="WF_GATEKIT" title="$l10n_wf_gateKit" showOnPriceTable="false" isPalletType="true">
             <physics massPerLiter="206" maxPhysicalSurfaceAngle="38"/>
             <economy pricePerLiter="0"/>
-            <image hud="hud_gateKit.dds"/>
-            <pallet filename="fieldGateKit.xml"/>
+            <image hud="textures/hud/hud_gateKit.dds"/>
+            <pallet filename="objects/pallets/fieldGateKit.xml"/>
         </fillType>
         <fillType name="WF_STILEKIT" title="$l10n_wf_stileKit" showOnPriceTable="false" isPalletType="true">
             <physics massPerLiter="124" maxPhysicalSurfaceAngle="38"/>
             <economy pricePerLiter="0"/>
-            <image hud="hud_stileKit.dds"/>
-            <pallet filename="stepStileKit.xml"/>
+            <image hud="textures/hud/hud_stileKit.dds"/>
+            <pallet filename="objects/pallets/stepStileKit.xml"/>
         </fillType>
     </fillTypes>
 </map>

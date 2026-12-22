@@ -6,7 +6,7 @@
 *.xml text eol=lf
 *.lua text eol=lf
 *.i3d text eol=lf
-/cleanWall.i3d text eol=crlf
+/objects/fences/cleanWall.i3d text eol=crlf
 *.shapes binary
 *.ogg binary
 

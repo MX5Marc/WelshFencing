@@ -10,7 +10,7 @@ function S.registerEventListeners(t)
     end
 end
 function S:onLoad()
-    if W.sameFile(self.configFileName,W.directory.."fencingMallet.xml") then
+    if W.sameFile(self.configFileName,W.directory.."objects/handTools/fencingMallet.xml") then
         self.wfMallet={events={},pivot=I3DUtil.indexToObject(self.components,"strikePivot",self.i3dMappings)}
     else
         self.wfSurvey={events={}}

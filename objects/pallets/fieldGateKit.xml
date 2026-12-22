@@ -9,7 +9,7 @@
         <specs>
             <weight ignore="true"/>
         </specs>
-        <image>store_gateKit.dds</image>
+        <image>textures/store/store_gateKit.dds</image>
         <price>700</price>
         <allowLeasing>false</allowLeasing>
         <canBeSold>false</canBeSold>
@@ -21,7 +21,7 @@
     </storeData>
     <base>
         <typeDesc>$l10n_wf_gateKit</typeDesc>
-        <filename>fieldGateKit.i3d</filename>
+        <filename>objects/pallets/fieldGateKit.i3d</filename>
         <size width="1.46" length="4.80" height="0.6"/>
         <canBeReset>false</canBeReset>
         <components maxMass="298">

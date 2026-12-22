@@ -9,7 +9,7 @@
         <specs>
             <weight ignore="true"/>
         </specs>
-        <image>store_stileKit.dds</image>
+        <image>textures/store/store_stileKit.dds</image>
         <price>165</price>
         <allowLeasing>false</allowLeasing>
         <canBeSold>false</canBeSold>
@@ -21,7 +21,7 @@
     </storeData>
     <base>
         <typeDesc>$l10n_wf_stileKit</typeDesc>
-        <filename>stepStileKit.i3d</filename>
+        <filename>objects/pallets/stepStileKit.i3d</filename>
         <size width="1.17" length="2.12" height="0.6"/>
         <canBeReset>false</canBeReset>
         <components maxMass="181">

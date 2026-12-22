@@ -6,7 +6,7 @@
         <functions>
             <function>$l10n_wf_reelUse</function>
         </functions>
-        <image>store_reel.dds</image>
+        <image>textures/store/store_reel.dds</image>
         <price>45</price>
         <lifetime>1000</lifetime>
         <dailyUpkeep>0</dailyUpkeep>
@@ -18,7 +18,7 @@
         <canBeSold>true</canBeSold>
     </storeData>
     <base>
-        <filename>surveyReel.i3d</filename>
+        <filename>objects/handTools/surveyReel.i3d</filename>
         <typeDesc>$l10n_wf_reel</typeDesc>
         <graphics node="graphics" lockFirstPerson="true"/>
         <handNode node="handNode"/>

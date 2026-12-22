@@ -5,7 +5,7 @@
         <functions>
             <function>$l10n_wf_wallUse</function>
         </functions>
-        <image>store_welshStoneWalls.dds</image>
+        <image>textures/store/store_welshStoneWalls.dds</image>
         <price>100</price>
         <dailyUpkeep>0</dailyUpkeep>
         <lifetime>1000</lifetime>
@@ -22,7 +22,7 @@
         </brush>
     </storeData>
     <base>
-        <filename>cleanWall.i3d</filename>
+        <filename>objects/fences/cleanWall.i3d</filename>
     </base>
     <placement useRandomYRotation="false" useManualYRotation="true">
         <sounds>

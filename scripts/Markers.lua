@@ -5,7 +5,7 @@ local view
 local function open()
     if view then return view end
     if W.noMarkers then return end
-    local file,request=g_i3DManager:loadSharedI3DFile(W.directory.."markers.i3d",false,false)
+    local file,request=g_i3DManager:loadSharedI3DFile(W.directory.."objects/handTools/markers.i3d",false,false)
     if not file or file==0 then
         W.noMarkers=true
         Logging.warning("Welsh Fencing: the peg and twine model could not be opened.")

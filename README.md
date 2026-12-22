@@ -21,23 +21,46 @@ Each section ages separately. Inspect it with the mallet, brace failing timber o
 
 ### Install
 
-Download **`FS25_WelshFencing.zip`** from **Assets**. Keep it zipped in `Documents/My Games/FarmingSimulator2025/mods` and enable **Welsh Fencing & Stone Walls** when you load your save. Both boundary types and the tools are included in this one ZIP.
+Download **`FS25_DM_WelshFencing.zip`** from **Assets**. Keep it zipped in `Documents/My Games/FarmingSimulator2025/mods` and enable **Welsh Fencing & Stone Walls** when you load your save. The ZIP includes both types of boundary and all the tools.
 
-The four-page **`Welsh-Fencing-Player-Guide.pdf`** covers equipment, controls, gate placement, repairs and collision damage. Keep the PDF outside your mods folder.
+Keep the guide outside your mods folder. The four-page **`Welsh-Fencing-Player-Guide.pdf`** covers equipment, controls, gate placement, repairs and collision damage.
 
 *Derwen Modding*
 
 ## Source and packaging
 
+### Compatibility with earlier test saves
+
+FS25 uses the ZIP name and the paths to the shop and placeable XML files when it saves a boundary, tool or vehicle. For a save created with the earlier test build, keep its original package. Start a fresh save with the release ZIP. Never enable both copies together. Renaming the ZIP alone cannot migrate the saved paths.
+
+### Folder layout
+
+Only `modDesc.xml` is at the root of the release ZIP.
+
+| Folder | Contents |
+| --- | --- |
+| `objects/fences/` | Timber and stone catalogues, scenes and geometry |
+| `objects/handTools/` | Survey reel, markers and fencing mallet |
+| `objects/implements/` | DP 200 post driver |
+| `objects/pallets/` | Post pallet, field gate and stile kits |
+| `textures/` | Shared materials, mod icon, store images and HUD icons |
+| `scripts/` | Surveying, construction, maintenance and impacts |
+| `config/`, `l10n/`, `sounds/` | Fill types, translations and post driver audio |
+
+XML asset paths start at the mod root. Scene texture and geometry paths start at the I3D file's directory. The wall scene uses `welshStoneWalls.i3d.shapes`.
+
+### Export and check
+
 The game files start at `modDesc.xml` in this directory. The archive rules exclude documentation, repository files and tests. To export the checked-out commit for local use, run the following from the repository root.
 
 ```sh
-git archive --format=zip -o ../FS25_WelshFencing.zip HEAD
+git archive --format=zip -o ../FS25_DM_WelshFencing.zip HEAD
+python tests/check_package.py ../FS25_DM_WelshFencing.zip
 ```
 
 The release ZIP uses fixed timestamps and compression. A Git export can have a different archive checksum even when all 75 game files match.
 
 | Download | SHA-256 |
 | --- | --- |
-| `FS25_WelshFencing.zip` | `33100b299a9d727ddf57fcd437edfd872cbc8c9f5383c759380addd94edacb19` |
-| `Welsh-Fencing-Player-Guide.pdf` | `08bccaf79e12fc39ee60197f11f1d882fbb69d1a82c747b00ae18eca63180a2e` |
+| `FS25_DM_WelshFencing.zip` | `15f655b67f844fce8484c9f7d6103def3ec9f2770ffc876b3743c097b6092f30` |
+| `Welsh-Fencing-Player-Guide.pdf` | `9aaf56843ea679aa84298308b3132188a866b2705b453a58d2ddb6e933b10231` |
