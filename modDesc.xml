@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <modDesc descVersion="116">
     <author>Derwen Modding</author>
-    <version>1.0.0.0</version>
+    <version>1.0.0.1</version>
     <title>
         <en>Welsh Fencing &amp; Stone Walls</en>
         <de>Walisische Zäune &amp; Steinmauern</de>
@@ -16,7 +16,10 @@ Drive the Derwen DP 200 along the string to put up a timber fence. For tight cor
 
 Each section ages separately. Use the mallet to inspect and repair it, brace failing timber or recover materials as you dismantle a run. Press F1 to see the controls for the tool in your hand.
 
-In single-player, Traffic Courtesy can damage the section you hit with a vehicle. To enable this optional feature, choose a speed under Minimum Accident Speed.]]></en>
+In single-player, Traffic Courtesy can damage the section you hit with a vehicle. To enable this optional feature, choose a speed under Minimum Accident Speed.
+
+Changelog 1.0.0.1
+- With Freeform Pastures enabled, use the mallet to inspect a damaged section for signs of escaped livestock.]]></en>
         <de><![CDATA[Mod for Farming Simulator  |  Derwen Modding Licence v1.0 (modDesc.xml)
 
 Baue einen Holzzaun mit drei Riegeln oder eine walisische Trockenmauer. Wähle im Baumodus einen Zustand von neu bis verfallen oder stecke den Verlauf mit Pflöcken und Richtschnur ab.
@@ -25,7 +28,10 @@ Fahre mit dem Derwen DP 200 an der Schnur entlang, um einen Holzzaun zu setzen. 
 
 Jeder Abschnitt altert einzeln. Mit dem Hammer kannst du ihn prüfen und reparieren, einen instabilen Zaun abstützen oder beim Abbau Material zurückgewinnen. F1 zeigt die Steuerung für das aktuelle Werkzeug.
 
-Im Einzelspieler können Unfälle mit dem optionalen Mod Traffic Courtesy den getroffenen Abschnitt beschädigen. Wähle dafür unter „Minimum Accident Speed“ eine Geschwindigkeit aus.]]></de>
+Im Einzelspieler können Unfälle mit dem optionalen Mod Traffic Courtesy den getroffenen Abschnitt beschädigen. Wähle dafür unter „Minimum Accident Speed“ eine Geschwindigkeit aus.
+
+Changelog 1.0.0.1
+- Mit Freeform Pastures kannst du beschädigte Abschnitte mit dem Zaunhammer auf Spuren entlaufener Tiere untersuchen.]]></de>
         <fr><![CDATA[Mod for Farming Simulator  |  Derwen Modding Licence v1.0 (modDesc.xml)
 
 Construisez une clôture à trois traverses ou un mur gallois en pierre sèche. Dans le menu Construction, choisissez un état allant de neuf à délabré, ou tracez vous-même le parcours avec le cordeau et les jalons.
@@ -34,7 +40,10 @@ Suivez le cordeau avec le Derwen DP 200 pour poser une clôture en bois. Dans le
 
 Chaque section vieillit à son rythme. Le maillet permet de l’inspecter et de la réparer, d’étayer une clôture fragilisée ou de récupérer des matériaux au démontage. Appuyez sur F1 pour afficher les commandes de l’outil en main.
 
-En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager la section heurtée. Pour activer les collisions, choisissez une vitesse sous « Minimum Accident Speed ».]]></fr>
+En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager la section heurtée. Pour activer les collisions, choisissez une vitesse sous « Minimum Accident Speed ».
+
+Changelog 1.0.0.1
+- Avec Freeform Pastures, inspectez les sections endommagées au maillet pour repérer les traces des animaux échappés.]]></fr>
     </description>
     <iconFilename>textures/icon_welshFencing.dds</iconFilename>
     <multiplayer supported="true"/>
@@ -91,6 +100,7 @@ En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager l
         <sourceFile filename="scripts/BoundaryEvents.lua"/>
         <sourceFile filename="scripts/Ageing.lua"/>
         <sourceFile filename="scripts/Impacts.lua"/>
+        <sourceFile filename="scripts/PastureBoundary.lua"/>
         <sourceFile filename="scripts/Inspection.lua"/>
         <sourceFile filename="scripts/Markers.lua"/>
         <sourceFile filename="scripts/SurveySave.lua"/>

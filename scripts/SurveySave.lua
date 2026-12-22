@@ -126,10 +126,14 @@ function W:loadMap()
     W.noticeCode,W.localFarm,W.noticeTime=nil,nil,0
     W.ready,W.markerDirty,W.selection,W.choice=false,true,W.timber,0
     W.impacts.start()
+    if g_server then g_currentMission.derwenWelshBoundary=W.pastureBoundary end
     g_messageCenter:subscribe(MessageType.FARM_DELETED,W.farmRemoved,W)
     if g_server then g_messageCenter:subscribe(MessageType.PERIOD_CHANGED,W.age.advance,W) end
 end
 function W:deleteMap()
+    if g_currentMission and g_currentMission.derwenWelshBoundary==W.pastureBoundary then
+        g_currentMission.derwenWelshBoundary=nil
+    end
     W.impacts.stop()
     W.age.reset()
     W.ready=false

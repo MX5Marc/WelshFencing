@@ -196,6 +196,16 @@ local function detail(s)
     if not s.report then return W.tell(g_localPlayer,"wait") end
     local left=s.report.left
     local when=left==-2 and W.t("failed") or left==-1 and W.t("wearPaused") or string.format(W.t("untilWear"),left)
+    -- Only the player's explicit detail request can reveal a trail at this bay.
+    local api=g_currentMission.derwenPastureRecovery
+    if type(api)=="table" and type(api.inspect)=="function" then
+        local farm=g_currentMission:getFarmId()
+        if farm and farm>0 then
+            local h=s.hit
+            local trail=api.inspect(farm,(h.ax+h.bx)*.5,(h.az+h.bz)*.5)
+            if type(trail)=="string" and trail~="" then when=when.."\n"..trail end
+        end
+    end
     g_currentMission:showBlinkingWarning(conditionText(s).."  ·  "..repairText(s).."\n"..when,3200)
 end
 function W.inspectionLabels(s,label)

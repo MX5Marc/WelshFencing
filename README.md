@@ -1,4 +1,4 @@
-# Welsh Fencing & Stone Walls 1.0.0.0
+# Welsh Fencing & Stone Walls 1.0.0.1
 
 [Illustrated player guide](docs/Welsh-Fencing-Player-Guide.pdf) · [Derwen Modding downloads](https://github.com/MX5Marc/Derwen-Modding-Downloads/releases)
 
@@ -17,13 +17,15 @@ The reel snaps to exposed fence and wall ends. Mark a crossing and bring the mat
 
 Each section ages separately. Inspect it with the mallet, brace failing timber or repair damage with posts or stones. You can dismantle one section at a time, recover materials and lift gates and stiles for reuse.
 
+With a compatible **Freeform Pastures** build, stock can escape through damaged sections on an occupied paddock. Use the mallet in inspection mode and press the primary action while looking at a section to check for signs of an escape. A full repair removes that section's risk. Bracing still leaves a small risk.
+
 **Optional collision damage in single-player** — Enable **Traffic Courtesy** and choose a **Minimum Accident Speed** in Game Settings. A light impact can sag the rails or dip the stonework. A harder hit can break the fence or breach the wall. Pull the whole vehicle and its attachments clear to see the damage. Ageing and repairs work without Traffic Courtesy.
 
 ### Install
 
 Download **`FS25_DM_WelshFencing.zip`** from **Assets**. Keep it zipped in `Documents/My Games/FarmingSimulator2025/mods` and enable **Welsh Fencing & Stone Walls** when you load your save. The ZIP includes both types of boundary and all the tools.
 
-Keep the guide outside your mods folder. The four-page **`Welsh-Fencing-Player-Guide.pdf`** covers equipment, controls, gate placement, repairs and collision damage.
+Keep the guide outside your mods folder. The five-page **`Welsh-Fencing-Player-Guide.pdf`** covers equipment, controls, gate placement, repairs, collision damage and escaped livestock.
 
 ### Use and sharing
 
@@ -62,7 +64,7 @@ git archive --format=zip -o ../FS25_DM_WelshFencing.zip HEAD
 python tests/check_package.py ../FS25_DM_WelshFencing.zip
 ```
 
-The release ZIP uses fixed timestamps and compression. A Git export can have a different archive checksum even when all 75 game files match.
+The original 1.0.0.0 release ZIP used fixed timestamps and compression. The historical checksums below apply only to that release.
 
 | Download | SHA-256 |
 | --- | --- |

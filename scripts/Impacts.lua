@@ -234,8 +234,9 @@ function I.resume(k,seg,ordinal,panel,r)
     job.at,job.direct=-1,true
     add({hits={job}})
 end
-function I.waiting(seg)
-    return pending[seg]~=nil
+function I.waiting(seg,ordinal)
+    local slots=pending[seg]
+    return slots~=nil and (ordinal==nil or slots[ordinal]~=nil)
 end
 
 local function connect()

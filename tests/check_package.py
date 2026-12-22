@@ -42,7 +42,9 @@ def check(archive):
     assert {f for f in registrations if ET.fromstring(files[f]).get("type") == "newFence"} == {
         "objects/fences/cleanWall.xml", "objects/fences/timber.xml"
     }
-    assert len(desc.findall("extraSourceFiles/sourceFile")) == 13
+    scripts = [s.attrib["filename"] for s in desc.findall("extraSourceFiles/sourceFile")]
+    assert len(scripts) == len(set(scripts)) == 14
+    assert scripts.index("scripts/PastureBoundary.lua") < scripts.index("scripts/SurveySave.lua")
 
     for source, data in files.items():
         if source.endswith((".xml", ".i3d")):
