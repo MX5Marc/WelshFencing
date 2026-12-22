@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vehicle type="pallet">
+    <annotation>Derwen Modding</annotation>
+    <storeData>
+        <name>$l10n_wf_pallet</name>
+        <functions>
+            <function>$l10n_wf_palletUse</function>
+        </functions>
+        <specs>
+            <combination xmlFilename="dp200.xml"/>
+            <weight ignore="true"/>
+        </specs>
+        <image>store_pallet.dds</image>
+        <price>640</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>false</canBeSold>
+        <showInStore>true</showInStore>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>pallets palletForestry</category>
+        <shopHeight>1.0</shopHeight>
+    </storeData>
+    <base>
+        <typeDesc>$l10n_wf_pallet</typeDesc>
+        <filename>postPallet.i3d</filename>
+        <size width="1.13" length="1.86" height="0.82"/>
+        <canBeReset>false</canBeReset>
+        <components maxMass="850">
+            <component centerOfMass="0 0.32 0" solverIterationCount="10" mass="45"/>
+        </components>
+        <showInVehicleMenu>false</showInVehicleMenu>
+        <mapHotspot available="false"/>
+        <input allowed="false"/>
+    </base>
+    <pallet fillUnitIndex="1" node="bearer">
+        <content>
+            <object node="wood01" useAsTensionBeltMesh="false"/>
+            <object node="wood02" useAsTensionBeltMesh="false"/>
+            <object node="wood03" useAsTensionBeltMesh="false"/>
+            <object node="wood04" useAsTensionBeltMesh="false"/>
+            <object node="wood05" useAsTensionBeltMesh="false"/>
+            <object node="wood06" useAsTensionBeltMesh="false"/>
+            <object node="wood07" useAsTensionBeltMesh="false"/>
+            <object node="wood08" useAsTensionBeltMesh="false"/>
+            <object node="wood09" useAsTensionBeltMesh="false"/>
+            <object node="wood10" useAsTensionBeltMesh="false"/>
+            <object node="wood11" useAsTensionBeltMesh="false"/>
+            <object node="wood12" useAsTensionBeltMesh="false"/>
+            <object node="wood13" useAsTensionBeltMesh="false"/>
+            <object node="wood14" useAsTensionBeltMesh="false"/>
+            <object node="wood15" useAsTensionBeltMesh="false"/>
+            <object node="wood16" useAsTensionBeltMesh="false"/>
+            <object node="wood17" useAsTensionBeltMesh="false"/>
+            <object node="wood18" useAsTensionBeltMesh="false"/>
+            <object node="wood19" useAsTensionBeltMesh="false"/>
+            <object node="wood20" useAsTensionBeltMesh="false"/>
+            <object node="wood21" useAsTensionBeltMesh="false"/>
+            <object node="wood22" useAsTensionBeltMesh="false"/>
+            <object node="wood23" useAsTensionBeltMesh="false"/>
+            <object node="wood24" useAsTensionBeltMesh="false"/>
+            <object node="wood25" useAsTensionBeltMesh="false"/>
+            <object node="wood26" useAsTensionBeltMesh="false"/>
+            <object node="wood27" useAsTensionBeltMesh="false"/>
+            <object node="wood28" useAsTensionBeltMesh="false"/>
+            <object node="wood29" useAsTensionBeltMesh="false"/>
+            <object node="wood30" useAsTensionBeltMesh="false"/>
+            <object node="wood31" useAsTensionBeltMesh="false"/>
+            <object node="wood32" useAsTensionBeltMesh="false"/>
+            <object node="wood33" useAsTensionBeltMesh="false"/>
+            <object node="wood34" useAsTensionBeltMesh="false"/>
+            <object node="wood35" useAsTensionBeltMesh="false"/>
+            <object node="wood36" useAsTensionBeltMesh="false"/>
+            <object node="wood37" useAsTensionBeltMesh="false"/>
+            <object node="wood38" useAsTensionBeltMesh="false"/>
+            <object node="wood39" useAsTensionBeltMesh="false"/>
+            <object node="wood40" useAsTensionBeltMesh="false"/>
+            <object node="wood41" useAsTensionBeltMesh="false"/>
+            <object node="wood42" useAsTensionBeltMesh="false"/>
+            <object node="wood43" useAsTensionBeltMesh="false"/>
+            <object node="wood44" useAsTensionBeltMesh="false"/>
+            <object node="wood45" useAsTensionBeltMesh="false"/>
+            <object node="wood46" useAsTensionBeltMesh="false"/>
+            <object node="wood47" useAsTensionBeltMesh="false"/>
+            <object node="wood48" useAsTensionBeltMesh="false"/>
+            <object node="wood49" useAsTensionBeltMesh="false"/>
+            <object node="wood50" useAsTensionBeltMesh="false"/>
+            <object node="wood51" useAsTensionBeltMesh="false"/>
+            <object node="wood52" useAsTensionBeltMesh="false"/>
+            <object node="wood53" useAsTensionBeltMesh="false"/>
+            <object node="wood54" useAsTensionBeltMesh="false"/>
+            <object node="wood55" useAsTensionBeltMesh="false"/>
+            <object node="wood56" useAsTensionBeltMesh="false"/>
+            <object node="wood57" useAsTensionBeltMesh="false"/>
+            <object node="wood58" useAsTensionBeltMesh="false"/>
+            <object node="wood59" useAsTensionBeltMesh="false"/>
+            <object node="wood60" useAsTensionBeltMesh="false"/>
+            <object node="wood61" useAsTensionBeltMesh="false"/>
+            <object node="wood62" useAsTensionBeltMesh="false"/>
+            <object node="wood63" useAsTensionBeltMesh="false"/>
+            <object node="wood64" useAsTensionBeltMesh="false"/>
+        </content>
+        <sounds>
+            <unload template="palletsFillWood"/>
+        </sounds>
+    </pallet>
+    <fillUnit>
+        <fillUnitConfigurations>
+            <fillUnitConfiguration>
+                <fillUnits removeVehicleIfEmpty="true" removeVehicleThreshold="0.01">
+                    <fillUnit unitTextOverride="$l10n_unit_pieces" fillTypes="WF_FENCEPOST" uiPrecision="3" capacity="64" startFillType="WF_FENCEPOST" startFillLevel="64" ignoreFillLimit="true" synchronizeFullFillLevel="true"/>
+                </fillUnits>
+            </fillUnitConfiguration>
+        </fillUnitConfigurations>
+    </fillUnit>
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="6" jointTransY="0.1" jointLimitToRotY="true"/>
+    <i3dMappings>
+        <i3dMapping id="bearer" node="0&gt;0"/>
+        <i3dMapping id="wood01" node="0&gt;1"/>
+        <i3dMapping id="wood02" node="0&gt;2"/>
+        <i3dMapping id="wood03" node="0&gt;3"/>
+        <i3dMapping id="wood04" node="0&gt;4"/>
+        <i3dMapping id="wood05" node="0&gt;5"/>
+        <i3dMapping id="wood06" node="0&gt;6"/>
+        <i3dMapping id="wood07" node="0&gt;7"/>
+        <i3dMapping id="wood08" node="0&gt;8"/>
+        <i3dMapping id="wood09" node="0&gt;9"/>
+        <i3dMapping id="wood10" node="0&gt;10"/>
+        <i3dMapping id="wood11" node="0&gt;11"/>
+        <i3dMapping id="wood12" node="0&gt;12"/>
+        <i3dMapping id="wood13" node="0&gt;13"/>
+        <i3dMapping id="wood14" node="0&gt;14"/>
+        <i3dMapping id="wood15" node="0&gt;15"/>
+        <i3dMapping id="wood16" node="0&gt;16"/>
+        <i3dMapping id="wood17" node="0&gt;17"/>
+        <i3dMapping id="wood18" node="0&gt;18"/>
+        <i3dMapping id="wood19" node="0&gt;19"/>
+        <i3dMapping id="wood20" node="0&gt;20"/>
+        <i3dMapping id="wood21" node="0&gt;21"/>
+        <i3dMapping id="wood22" node="0&gt;22"/>
+        <i3dMapping id="wood23" node="0&gt;23"/>
+        <i3dMapping id="wood24" node="0&gt;24"/>
+        <i3dMapping id="wood25" node="0&gt;25"/>
+        <i3dMapping id="wood26" node="0&gt;26"/>
+        <i3dMapping id="wood27" node="0&gt;27"/>
+        <i3dMapping id="wood28" node="0&gt;28"/>
+        <i3dMapping id="wood29" node="0&gt;29"/>
+        <i3dMapping id="wood30" node="0&gt;30"/>
+        <i3dMapping id="wood31" node="0&gt;31"/>
+        <i3dMapping id="wood32" node="0&gt;32"/>
+        <i3dMapping id="wood33" node="0&gt;33"/>
+        <i3dMapping id="wood34" node="0&gt;34"/>
+        <i3dMapping id="wood35" node="0&gt;35"/>
+        <i3dMapping id="wood36" node="0&gt;36"/>
+        <i3dMapping id="wood37" node="0&gt;37"/>
+        <i3dMapping id="wood38" node="0&gt;38"/>
+        <i3dMapping id="wood39" node="0&gt;39"/>
+        <i3dMapping id="wood40" node="0&gt;40"/>
+        <i3dMapping id="wood41" node="0&gt;41"/>
+        <i3dMapping id="wood42" node="0&gt;42"/>
+        <i3dMapping id="wood43" node="0&gt;43"/>
+        <i3dMapping id="wood44" node="0&gt;44"/>
+        <i3dMapping id="wood45" node="0&gt;45"/>
+        <i3dMapping id="wood46" node="0&gt;46"/>
+        <i3dMapping id="wood47" node="0&gt;47"/>
+        <i3dMapping id="wood48" node="0&gt;48"/>
+        <i3dMapping id="wood49" node="0&gt;49"/>
+        <i3dMapping id="wood50" node="0&gt;50"/>
+        <i3dMapping id="wood51" node="0&gt;51"/>
+        <i3dMapping id="wood52" node="0&gt;52"/>
+        <i3dMapping id="wood53" node="0&gt;53"/>
+        <i3dMapping id="wood54" node="0&gt;54"/>
+        <i3dMapping id="wood55" node="0&gt;55"/>
+        <i3dMapping id="wood56" node="0&gt;56"/>
+        <i3dMapping id="wood57" node="0&gt;57"/>
+        <i3dMapping id="wood58" node="0&gt;58"/>
+        <i3dMapping id="wood59" node="0&gt;59"/>
+        <i3dMapping id="wood60" node="0&gt;60"/>
+        <i3dMapping id="wood61" node="0&gt;61"/>
+        <i3dMapping id="wood62" node="0&gt;62"/>
+        <i3dMapping id="wood63" node="0&gt;63"/>
+        <i3dMapping id="wood64" node="0&gt;64"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;68"/>
+    </i3dMappings>
+</vehicle>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="newFence">
+    <storeData>
+        <name>$l10n_wf_timber</name>
+        <functions>
+            <function>$l10n_wf_timberUse</function>
+        </functions>
+        <image>store_fence.dds</image>
+        <price>28</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>fences</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>newFence</type>
+            <category>decoration</category>
+            <tab>newFences</tab>
+        </brush>
+    </storeData>
+    <base>
+        <filename>timber.i3d</filename>
+    </base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <sounds>
+            <place template="fenceWoodImp"/>
+            <destroy template="destroyFence"/>
+        </sounds>
+    </placement>
+    <fence>
+        <segment id="SEGMENT" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="28">
+            <poles>
+                <pole node="sound0Post" height="1.16" radius="0"/>
+                <pole node="sound1Post" height="1.16" radius="0"/>
+                <pole node="sound2Post" height="1.16" radius="0"/>
+            </poles>
+            <panels maxScale="1.34" useRandomization="true">
+                <panel node="sound0Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="sound0RailsCol"/>
+                <panel node="sound1Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="sound1RailsCol"/>
+                <panel node="sound2Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="sound2RailsCol"/>
+            </panels>
+        </segment>
+        <segment id="WEATHERED" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="22">
+            <poles>
+                <pole node="silver0Post" height="1.16" radius="0"/>
+                <pole node="silver1Post" height="1.16" radius="0"/>
+                <pole node="silver2Post" height="1.16" radius="0"/>
+            </poles>
+            <panels maxScale="1.34" useRandomization="true">
+                <panel node="silver0Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="silver0RailsCol"/>
+                <panel node="silver1Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="silver1RailsCol"/>
+                <panel node="silver2Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="silver2RailsCol"/>
+            </panels>
+        </segment>
+        <segment id="PATCHED" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="16">
+            <poles>
+                <pole node="patched0Post" height="1.16" radius="0"/>
+                <pole node="patched1Post" height="1.16" radius="0"/>
+                <pole node="patched2Post" height="1.16" radius="0"/>
+            </poles>
+            <panels maxScale="1.34" useRandomization="true">
+                <panel node="patched0Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="patched0RailsCol"/>
+                <panel node="patched1Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="patched1RailsCol"/>
+                <panel node="patched2Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="patched2RailsCol"/>
+            </panels>
+        </segment>
+        <segment id="BROKEN" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="9">
+            <poles>
+                <pole node="breach0Post" height="1.16" radius="0"/>
+                <pole node="breach1Post" height="1.16" radius="0"/>
+                <pole node="breach2Post" height="1.16" radius="0"/>
+            </poles>
+            <panels maxScale="1.34" useRandomization="true">
+                <panel node="breach0Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true"/>
+                <panel node="breach1Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true"/>
+                <panel node="breach2Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="FAILING" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="13">
+            <poles>
+                <pole node="failing0Post" height="1.16" radius="0"/>
+                <pole node="failing1Post" height="1.16" radius="0"/>
+                <pole node="failing2Post" height="1.16" radius="0"/>
+            </poles>
+            <panels maxScale="1.34" useRandomization="true">
+                <panel node="failing0Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="failing0RailsCol"/>
+                <panel node="failing1Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="failing1RailsCol"/>
+                <panel node="failing2Rails" length="1.8" width="0.16" height="1.13" alignY="false" scaleZ="true" collisionNode="failing2RailsCol"/>
+            </panels>
+        </segment>
+        <segment id="FIELD_GATE" class="FenceGate" maxVerticalAngle="45" maxSlopeAngle="4" price="125">
+            <gate node="fieldGate" length="5.6" depth="4.9" depthOffset="4.5" alignY="true" hasStartPole="false" hasEndPole="false">
+                <animatedObject saveId="welshFieldGate" useAIBlockingRegion="true">
+                    <animation duration="3.2">
+                        <part node="fieldGateLeaf">
+                            <keyFrame time="0" rotation="0 0 0"/>
+                            <keyFrame time="0.35" rotation="0 -5 0"/>
+                            <keyFrame time="2.8" rotation="0 -85 0"/>
+                            <keyFrame time="3.2" rotation="0 -90 0"/>
+                        </part>
+                    </animation>
+                    <controls triggerNode="fieldGateTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor"/>
+                    <sounds>
+                        <moving linkNode="fieldGateLeaf" template="fenceMetalLoop"/>
+                        <posEnd linkNode="fieldGateLeaf" template="fenceMetalOpen"/>
+                        <negEnd linkNode="fieldGateLeaf" template="fenceMetalClose"/>
+                    </sounds>
+                </animatedObject>
+            </gate>
+        </segment>
+        <segment id="STEP_STILE" class="FenceGate" maxVerticalAngle="45" maxSlopeAngle="12" price="75">
+            <gate node="stepStile" length="2.2" depth="1.7" depthOffset="0" alignY="true" hasStartPole="false" hasEndPole="false"/>
+        </segment>
+    </fence>
+    <i3dMappings>
+        <i3dMapping id="sound0Post" node="0&gt;0"/>
+        <i3dMapping id="sound0Rails" node="0&gt;1"/>
+        <i3dMapping id="sound0RailsCol" node="0&gt;1|0"/>
+        <i3dMapping id="sound1Post" node="0&gt;2"/>
+        <i3dMapping id="sound1Rails" node="0&gt;3"/>
+        <i3dMapping id="sound1RailsCol" node="0&gt;3|0"/>
+        <i3dMapping id="sound2Post" node="0&gt;4"/>
+        <i3dMapping id="sound2Rails" node="0&gt;5"/>
+        <i3dMapping id="sound2RailsCol" node="0&gt;5|0"/>
+        <i3dMapping id="silver0Post" node="0&gt;6"/>
+        <i3dMapping id="silver0Rails" node="0&gt;7"/>
+        <i3dMapping id="silver0RailsCol" node="0&gt;7|0"/>
+        <i3dMapping id="silver1Post" node="0&gt;8"/>
+        <i3dMapping id="silver1Rails" node="0&gt;9"/>
+        <i3dMapping id="silver1RailsCol" node="0&gt;9|0"/>
+        <i3dMapping id="silver2Post" node="0&gt;10"/>
+        <i3dMapping id="silver2Rails" node="0&gt;11"/>
+        <i3dMapping id="silver2RailsCol" node="0&gt;11|0"/>
+        <i3dMapping id="patched0Post" node="0&gt;12"/>
+        <i3dMapping id="patched0Rails" node="0&gt;13"/>
+        <i3dMapping id="patched0RailsCol" node="0&gt;13|0"/>
+        <i3dMapping id="patched1Post" node="0&gt;14"/>
+        <i3dMapping id="patched1Rails" node="0&gt;15"/>
+        <i3dMapping id="patched1RailsCol" node="0&gt;15|0"/>
+        <i3dMapping id="patched2Post" node="0&gt;16"/>
+        <i3dMapping id="patched2Rails" node="0&gt;17"/>
+        <i3dMapping id="patched2RailsCol" node="0&gt;17|0"/>
+        <i3dMapping id="breach0Post" node="0&gt;18"/>
+        <i3dMapping id="breach0Rails" node="0&gt;19"/>
+        <i3dMapping id="breach1Post" node="0&gt;20"/>
+        <i3dMapping id="breach1Rails" node="0&gt;21"/>
+        <i3dMapping id="breach2Post" node="0&gt;22"/>
+        <i3dMapping id="breach2Rails" node="0&gt;23"/>
+        <i3dMapping id="failing0Post" node="0&gt;24"/>
+        <i3dMapping id="failing0Rails" node="0&gt;25"/>
+        <i3dMapping id="failing0RailsCol" node="0&gt;25|0"/>
+        <i3dMapping id="failing1Post" node="0&gt;26"/>
+        <i3dMapping id="failing1Rails" node="0&gt;27"/>
+        <i3dMapping id="failing1RailsCol" node="0&gt;27|0"/>
+        <i3dMapping id="failing2Post" node="0&gt;28"/>
+        <i3dMapping id="failing2Rails" node="0&gt;29"/>
+        <i3dMapping id="failing2RailsCol" node="0&gt;29|0"/>
+        <i3dMapping id="fieldGate" node="0&gt;30"/>
+        <i3dMapping id="fieldGateLeaf" node="0&gt;30|0"/>
+        <i3dMapping id="fieldGateTrigger" node="0&gt;30|4"/>
+        <i3dMapping id="stepStile" node="0&gt;31"/>
+    </i3dMappings>
+</placeable>

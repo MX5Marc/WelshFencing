@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<l10n>
+    <texts>
+        <text name="input_WF_MATERIAL" text="Changer de matériau"/>
+        <text name="input_WF_UNDO" text="Retirer le dernier jalon"/>
+        <text name="input_WF_CLEAR" text="Effacer le tracé restant"/>
+        <text name="input_WF_TOOL_OPTION" text="Choix au cordeau ou réparation au maillet"/>
+        <text name="input_WF_ALTER" text="Démonter ou combler une ouverture"/>
+        <text name="input_WF_INSPECT" text="Examiner clôture ou mur"/>
+        <text name="input_WF_DRIVE" text="Commencer la clôture"/>
+        <text name="input_WF_LOAD" text="Charger des piquets"/>
+        <text name="input_WF_REPAIR" text="Commencer les réparations"/>
+        <text name="wf_timber" text="Clôture galloise en bois"/>
+        <text name="wf_timberUse" text="Clôture à trois traverses en cinq états, avec barrière et échalier. Réparez au maillet ou avec le DP 200."/>
+        <text name="wf_wall" text="Murs gallois en pierre sèche"/>
+        <text name="wf_wallUse" text="Mur en pierre sèche en six états, avec barrière et échalier en bois. Pour le réparer, utilisez un maillet et une remorque de pierres."/>
+        <text name="wf_pallet" text="Piquets de clôture (64)"/>
+        <text name="wf_palletUse" text="64 piquets pour le DP 200 ou le maillet. Traverses et fixations comprises."/>
+        <text name="wf_posts" text="Piquets"/>
+        <text name="wf_driver" text="Derwen DP 200"/>
+        <text name="wf_type" text="Enfonce-pieux"/>
+        <text name="wf_driverUse" text="Chargez jusqu’à 25 piquets. Abaissez l’outil et suivez le fil ou longez une clôture pour la réparer."/>
+        <text name="wf_reel" text="Cordeau et jalons"/>
+        <text name="wf_reelUse" text="Tracez une clôture ou un mur. Accrochez le cordeau à une extrémité libre, choisissez une barrière ou un échalier et vérifiez le sens d’ouverture."/>
+        <text name="wf_mStone" text="pierre"/>
+        <text name="wf_mTimber" text="bois"/>
+        <text name="wf_first" text="Premier jalon · %s"/>
+        <text name="wf_continue" text="Ajouter un jalon · %s · %d sections"/>
+        <text name="wf_switch" text="Passer à %s"/>
+        <text name="wf_undo" text="Retirer le dernier jalon"/>
+        <text name="wf_clear" text="Effacer le tracé restant"/>
+        <text name="wf_lay" text="Construire la section · %d l"/>
+        <text name="wf_mallet" text="Maillet de clôture"/>
+        <text name="wf_malletUse" text="Construisez au grand jalon. Placez les piquets à moins de 6 m ou la remorque de pierres à moins de 10 m. Posez des kits, inspectez les sections et récupérez des matériaux."/>
+        <text name="wf_gateKit" text="Kit de barrière · 5,6 m"/>
+        <text name="wf_gateKitUse" text="Une barrière métallique avec poteaux et ferrures. Levez par le côté. Déposez à moins de 10 m de l’ouverture, hors du débattement."/>
+        <text name="wf_stileKit" text="Kit d’échalier · 2,2 m"/>
+        <text name="wf_stileKitUse" text="Un échalier avec poteaux, marches et ferrures. Levez par le côté et déposez à moins de 10 m de l’ouverture."/>
+        <text name="wf_pickGate" text="Choisir une barrière · 5,6 m"/>
+        <text name="wf_flipGate" text="Inverser l’ouverture"/>
+        <text name="wf_pickStile" text="Choisir un échalier · 2,2 m"/>
+        <text name="wf_pickLine" text="Revenir au tracé normal"/>
+        <text name="wf_markGate" text="Marquer la barrière · gonds ici"/>
+        <text name="wf_markReverse" text="Marquer la barrière · gonds en face"/>
+        <text name="wf_markStile" text="Marquer l’échalier · 2,2 m"/>
+        <text name="wf_fitGate" text="Poser la barrière · 1 kit"/>
+        <text name="wf_fitStile" text="Poser l’échalier · 1 kit"/>
+        <text name="wf_mendWood" text="Réparer la clôture"/>
+        <text name="wf_layWood" text="Poser une section en bois · reste %d"/>
+        <text name="wf_setLine" text="Tracez d’abord une ligne"/>
+        <text name="wf_snapWood" text="Accrocher en bout de clôture"/>
+        <text name="wf_snapStone" text="Accrocher en bout de mur"/>
+        <text name="wf_snapLoop" text="Fermer au premier jalon"/>
+        <text name="wf_snapExact" text="%s · ajustement exact"/>
+        <text name="wf_snapFill" text="%s + %s m de %s"/>
+        <text name="wf_snapShort" text="Ouverture trop étroite"/>
+        <text name="wf_snapUnfit" text="Aucune section adaptée"/>
+        <text name="wf_snapLostShort" text="Extrémité modifiée · vérifiez le tracé"/>
+        <text name="wf_snapLost" text="L’extrémité a changé. Vérifiez le tracé et corrigez-le si nécessaire."/>
+        <text name="wf_firstPeg" text="Posez un premier jalon."/>
+        <text name="wf_nearPeg" text="Placez-vous près du dernier jalon face à l’ouverture."/>
+        <text name="wf_crossSlope" text="Pente trop forte. Choisissez un endroit plus plat."/>
+        <text name="wf_swingGround" text="Le terrain gêne le passage. Inversez la barrière ou choisissez un sol plus plat."/>
+        <text name="wf_swingLine" text="La ligne gêne le débattement. Inversez le portail ou déplacez la ligne."/>
+        <text name="wf_swingBlocked" text="Reculez. Dégagez le passage et le débattement des véhicules et des kits."/>
+        <text name="wf_gatePeg" text="Barrière marquée. Continuez depuis l’autre poteau."/>
+        <text name="wf_stilePeg" text="Échalier marqué. Continuez depuis l’autre poteau."/>
+        <text name="wf_crossUnavailable" text="Passage indisponible. Vérifiez le mod installé."/>
+        <text name="wf_resurvey" text="Terrain modifié. Retracez l’ouverture."/>
+        <text name="wf_needMallet" text="Pose suspendue. Dégagez l’ouverture et posez le kit au maillet."/>
+        <text name="wf_noGateKit" text="Déposez votre kit de barrière de 5,6 m à moins de 10 m."/>
+        <text name="wf_noStileKit" text="Déposez votre kit d’échalier de 2,2 m à moins de 10 m."/>
+        <text name="wf_gateInstalled" text="Barrière posée. Rangez l’outil pour l’ouvrir."/>
+        <text name="wf_stileInstalled" text="Échalier posé."/>
+        <text name="wf_handStock" text="Piquets requis · %d. Approchez une palette ou le DP 200 à l’arrêt à moins de 6 m."/>
+        <text name="wf_woodBuilt" text="Section en bois posée · stock utilisé %d"/>
+        <text name="wf_woodDone" text="Clôture terminée · dernière section %d"/>
+        <text name="wf_woodMended" text="Clôture réparée · stock utilisé %d"/>
+        <text name="wf_mend" text="Réparer le mur"/>
+        <text name="wf_drive" text="Commencer la clôture"/>
+        <text name="wf_repair" text="Commencer les réparations"/>
+        <text name="wf_pauseRepair" text="Arrêter les réparations"/>
+        <text name="wf_pause" text="Arrêter la pose"/>
+        <text name="wf_load" text="Charger les piquets · %s/25"/>
+        <text name="wf_chooseStone" text="Pierre sélectionnée. Construisez au maillet."/>
+        <text name="wf_chooseTimber" text="Bois sélectionné. Utilisez le maillet ou le DP 200."/>
+        <text name="wf_start" text="Premier jalon posé. Marquez l’angle suivant ou la fin."/>
+        <text name="wf_pegged" text="Tracé prêt · %d sections restantes"/>
+        <text name="wf_adjusted" text="Extrémité ajustée · %d sections"/>
+        <text name="wf_undone" text="Dernier jalon retiré."/>
+        <text name="wf_cleared" text="Tracé restant effacé."/>
+        <text name="wf_confirm" text="Appuyez à nouveau pour effacer le tracé restant."/>
+        <text name="wf_short" text="Éloignez-vous du jalon précédent."/>
+        <text name="wf_limit" text="Terminez ce tracé avant de continuer."/>
+        <text name="wf_backtrack" text="Retirez le dernier jalon avant de revenir en arrière."/>
+        <text name="wf_blocked" text="Vérifiez les obstacles, l’eau et le terrain."/>
+        <text name="wf_land" text="La section entière doit être sur vos terres."/>
+        <text name="wf_denied" text="Vérifiez l’outil, la ferme et les droits de construction."/>
+        <text name="wf_slope" text="Pente excessive. Ajoutez un angle."/>
+        <text name="wf_reach" text="Rapprochez-vous du fil."/>
+        <text name="wf_walk" text="Placez-vous près du grand jalon, à côté de la section."/>
+        <text name="wf_empty" text="Marquez d’abord le début et la fin avec le cordeau."/>
+        <text name="wf_occupied" text="Section déjà clôturée. Ajustez le tracé."/>
+        <text name="wf_none" text="Aucune section abîmée à portée."/>
+        <text name="wf_wait" text="Synchronisation en cours. Réessayez dans un instant."/>
+        <text name="wf_changed" text="Tracé modifié. Vérifiez la position du jalon."/>
+        <text name="wf_walls" text="Le mur est indisponible. Vérifiez l’installation du mod."/>
+        <text name="wf_stone" text="Garez une remorque fermée avec au moins %d l de pierres à moins de 10 m."/>
+        <text name="wf_stoneBuilt" text="Section construite · %d l de pierres utilisés"/>
+        <text name="wf_stoneMended" text="Section réparée · %d l de pierres utilisés"/>
+        <text name="wf_stoneDone" text="Mur terminé · dernière section %d l"/>
+        <text name="wf_stop" text="Arrêtez-vous à côté de la palette."/>
+        <text name="wf_noPallet" text="Garez-vous à moins de 6 m de votre palette de piquets."/>
+        <text name="wf_full" text="Le râtelier est plein."/>
+        <text name="wf_transfer" text="Transfert impossible. Vérifiez le stock."/>
+        <text name="wf_loaded" text="Râtelier chargé · %s/25 lots"/>
+        <text name="wf_stock" text="Chargez les piquets. Cette section en demande %d."/>
+        <text name="wf_reload" text="Râtelier vide. Rechargez pour continuer."/>
+        <text name="wf_lower" text="Abaissez l’enfonce-pieux."/>
+        <text name="wf_motor" text="Démarrez le moteur du tracteur."/>
+        <text name="wf_paused" text="Enfonce-pieux arrêté."/>
+        <text name="wf_fixMode" text="Longez lentement la clôture abîmée."/>
+        <text name="wf_go" text="Suivez le fil depuis le grand jalon."/>
+        <text name="wf_align" text="Alignez le mât sur le grand jalon et avancez."/>
+        <text name="wf_alterMode" text="Démonter ou combler une ouverture"/>
+        <text name="wf_backBuild" text="Construire et réparer"/>
+        <text name="wf_alterOn" text="Visez une section. Clic droit pour choisir le remplacement."/>
+        <text name="wf_alterOff" text="Mode construction et réparation."/>
+        <text name="wf_cutMode" text="Démontage"/>
+        <text name="wf_aimCut" text="Visez une section à retirer"/>
+        <text name="wf_armCut" text="Cliquez à nouveau sous 4 secondes pour retirer cette section."/>
+        <text name="wf_confirmCut" text="Confirmer le démontage"/>
+        <text name="wf_removeFence" text="Retirer la clôture • récupérer %s lot"/>
+        <text name="wf_removeWall" text="Retirer le mur • récupérer %d l"/>
+        <text name="wf_removeGate" text="Déposer la barrière en kit"/>
+        <text name="wf_removeStile" text="Déposer l’échalier en kit"/>
+        <text name="wf_postRoom" text="Prévoyez %s lot sur une palette ou un DP 200 arrêté à 6 m."/>
+        <text name="wf_stoneRoom" text="Prévoyez %d l dans une remorque à pierres fermée à 10 m."/>
+        <text name="wf_tookWood" text="%s lot récupéré. Clic droit pour le remplacement."/>
+        <text name="wf_tookStone" text="%d l de pierres récupérés. Clic droit pour le remplacement."/>
+        <text name="wf_closeGate" text="Fermez complètement la barrière avant de la déposer."/>
+        <text name="wf_kitFailed" text="Kit indisponible. Passage conservé."/>
+        <text name="wf_kitLimit" text="Limite de palettes atteinte. Passage conservé."/>
+        <text name="wf_kitRoom" text="Dégagez un terrain plat près du passage pour le kit."/>
+        <text name="wf_liftGate" text="Barrière récupérée. Kit à côté de l’ouverture."/>
+        <text name="wf_liftStile" text="Échalier récupéré. Kit à côté de l’ouverture."/>
+        <text name="wf_gapWood" text="Clôture en bois"/>
+        <text name="wf_gapStone" text="Mur en pierre"/>
+        <text name="wf_gapGate" text="Barrière"/>
+        <text name="wf_gapFlip" text="Barrière inversée"/>
+        <text name="wf_gapStile" text="Échalier"/>
+        <text name="wf_cycleGap" text="Suivant • %s"/>
+        <text name="wf_openingSize" text="%s • ouverture de %.2f m%s"/>
+        <text name="wf_plusReturn" text="%s + %d × %s"/>
+        <text name="wf_noFit" text=" (inadapté)"/>
+        <text name="wf_aimGap" text="%s • visez une ouverture"/>
+        <text name="wf_gapGone" text="Visez une ouverture proche et balisée."/>
+        <text name="wf_gapLimit" text="Effacez d’abord un repère inutilisé."/>
+        <text name="wf_badFit" text="Dimensions incompatibles. Changez de choix ou retirez une autre section."/>
+        <text name="wf_tooNarrow" text="Ouverture trop étroite. Extrémités inchangées."/>
+        <text name="wf_returnWood" text="Passage posé. Terminez avec %d sections en bois."/>
+        <text name="wf_returnStone" text="Passage posé. Terminez avec %d sections de mur."/>
+        <text name="wf_dismiss" text="Laisser ouvert et effacer le repère"/>
+        <text name="wf_armForget" text="Répétez sous 4 secondes pour effacer uniquement ce repère."/>
+        <text name="wf_confirmForget" text="Confirmer l’effacement du repère"/>
+        <text name="wf_forgotten" text="Ouverture laissée libre."/>
+        <text name="wf_inspectMode" text="Examiner clôture ou mur"/>
+        <text name="wf_inspectOn" text="Inspection · Visez une section. Clic gauche pour les détails."/>
+        <text name="wf_inspectOff" text="Construction et réparation."/>
+        <text name="wf_lookBay" text="Viser une clôture ou un mur"/>
+        <text name="wf_inspection" text="%s · %d %% · usure %d a %d m"/>
+        <text name="wf_healthy" text="Bon état"/>
+        <text name="wf_silver" text="Grisé"/>
+        <text name="wf_patch" text="Renforcé"/>
+        <text name="wf_sag" text="Traverses affaissées"/>
+        <text name="wf_rails" text="Traverses cassées"/>
+        <text name="wf_worn" text="Patiné"/>
+        <text name="wf_dipped" text="Affaissé"/>
+        <text name="wf_endStone" text="Extrémité cassée"/>
+        <text name="wf_crumble" text="Effondrement partiel"/>
+        <text name="wf_breach" text="Brèche"/>
+        <text name="wf_noWork" text="Aucune réparation nécessaire"/>
+        <text name="wf_replaceWood" text="Réparer · 1 lot de piquets"/>
+        <text name="wf_replaceStone" text="Réparer · %d l de pierres"/>
+        <text name="wf_failed" text="Reconstruisez cette section."/>
+        <text name="wf_wearPaused" text="Vieillissement suspendu."/>
+        <text name="wf_untilWear" text="Prochaine évolution dans environ %d mois de jeu."/>
+        <text name="wf_braceAction" text="Étayer · 0,5 lot"/>
+        <text name="wf_noBrace" text="Seule une clôture défaillante ou cassée peut être étayée une fois."/>
+        <text name="wf_braceStock" text="Approchez un demi-lot de piquets à moins de 6 m."/>
+        <text name="wf_braced" text="Renfort temporaire posé. Une réparation complète reste nécessaire."/>
+        <text name="wf_ageWarning" text="Une limite se dégrade. Vérifiez-la avec le maillet."/>
+        <text name="wf_speedLabel0" text="Usure arrêtée · changer"/>
+        <text name="wf_speedLabel1" text="Réaliste 1× · changer"/>
+        <text name="wf_speedLabel3" text="Jeu 3× · changer"/>
+        <text name="wf_speedLabel6" text="Accéléré 6× · changer"/>
+        <text name="wf_speed0" text="Usure de toutes les clôtures et de tous les murs gallois désactivée."/>
+        <text name="wf_speed1" text="Toutes les limites galloises · usure réaliste 1×."/>
+        <text name="wf_speed3" text="Toutes les limites galloises · usure de jeu 3×."/>
+        <text name="wf_speed6" text="Toutes les limites galloises · usure accélérée 6×."/>
+        <text name="wf_adminOnly" text="Réservé à l’hôte ou à l’administrateur."/>
+        <text name="wf_slow" text="Ralentissez à 5 km/h et revenez au grand jalon."/>
+        <text name="wf_complete" text="Clôture en bois terminée."/>
+    </texts>
+</l10n>

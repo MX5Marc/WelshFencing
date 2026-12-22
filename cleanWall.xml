@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<placeable type="newFence">
+    <storeData>
+        <name>$l10n_wf_wall</name>
+        <functions>
+            <function>$l10n_wf_wallUse</function>
+        </functions>
+        <image>store_welshStoneWalls.dds</image>
+        <price>100</price>
+        <dailyUpkeep>0</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>PLACEABLE</species>
+        <category>fences</category>
+        <canBeSold>true</canBeSold>
+        <showInStore>true</showInStore>
+        <brush>
+            <type>newFence</type>
+            <category>decoration</category>
+            <tab>newFences</tab>
+        </brush>
+    </storeData>
+    <base>
+        <filename>cleanWall.i3d</filename>
+    </base>
+    <placement useRandomYRotation="false" useManualYRotation="true">
+        <sounds>
+            <place template="fenceStoneImp"/>
+            <destroy template="destroyFence"/>
+        </sounds>
+    </placement>
+    <fence>
+        <segment id="SEGMENT" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="100">
+            <panels maxScale="1.2">
+                <panel node="cleanWall" collisionNode="cleanWallCol" length="3" width="0.75" height="1.4" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="WEATHERED" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="100">
+            <panels maxScale="1.2">
+                <panel node="roundwall" collisionNode="roundwallCol" length="3" width="0.75" height="1.4" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="DIPPED" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="100">
+            <panels maxScale="1.2">
+                <panel node="brokenMid" collisionNode="brokenMidCol" length="3" width="0.75" height="1.4" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="CRUMBLING" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="100">
+            <panels maxScale="1.2">
+                <panel node="brokenEndMid" collisionNode="brokenEndMidCol" length="3" width="0.75" height="1.4" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="BROKEN" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="100">
+            <panels maxScale="1.2">
+                <panel node="brokenEnd" collisionNode="brokenEndCol" length="3" width="0.75" height="1.4" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="BREACHED" class="FenceSegment" maxVerticalAngle="45" maxSlopeAngle="45" price="100">
+            <panels maxScale="1.2">
+                <panel node="splitWall" collisionNode="splitWallCol" length="3" width="0.75" height="1.4" alignY="false" scaleZ="true"/>
+            </panels>
+        </segment>
+        <segment id="FIELD_GATE" class="FenceGate" maxVerticalAngle="45" maxSlopeAngle="4" price="125">
+            <gate node="fieldGate" length="5.6" depth="4.9" depthOffset="4.5" alignY="true">
+                <animatedObject saveId="welshFieldGate" useAIBlockingRegion="true">
+                    <animation duration="3.2">
+                        <part node="fieldGateLeaf">
+                            <keyFrame time="0" rotation="0 0 0"/>
+                            <keyFrame time="0.35" rotation="0 -5 0"/>
+                            <keyFrame time="2.8" rotation="0 -85 0"/>
+                            <keyFrame time="3.2" rotation="0 -90 0"/>
+                        </part>
+                    </animation>
+                    <controls triggerNode="fieldGateTrigger" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor"/>
+                    <sounds>
+                        <moving linkNode="fieldGateLeaf" template="fenceMetalLoop"/>
+                        <posEnd linkNode="fieldGateLeaf" template="fenceMetalOpen"/>
+                        <negEnd linkNode="fieldGateLeaf" template="fenceMetalClose"/>
+                    </sounds>
+                </animatedObject>
+            </gate>
+        </segment>
+        <segment id="STEP_STILE" class="FenceGate" maxVerticalAngle="45" maxSlopeAngle="12" price="75">
+            <gate node="stepStile" length="2.2" depth="1.7" depthOffset="0" alignY="true"/>
+        </segment>
+    </fence>
+    <i3dMappings>
+        <i3dMapping id="cleanWall" node="0&gt;0"/>
+        <i3dMapping id="cleanWallCol" node="0&gt;0|0"/>
+        <i3dMapping id="roundwall" node="0&gt;1"/>
+        <i3dMapping id="roundwallCol" node="0&gt;1|0"/>
+        <i3dMapping id="brokenMid" node="0&gt;2"/>
+        <i3dMapping id="brokenMidCol" node="0&gt;2|0"/>
+        <i3dMapping id="brokenEndMid" node="0&gt;3"/>
+        <i3dMapping id="brokenEndMidCol" node="0&gt;3|0"/>
+        <i3dMapping id="brokenEnd" node="0&gt;4"/>
+        <i3dMapping id="brokenEndCol" node="0&gt;4|0"/>
+        <i3dMapping id="splitWall" node="0&gt;5"/>
+        <i3dMapping id="splitWallCol" node="0&gt;5|0"/>
+        <i3dMapping id="fieldGate" node="0&gt;6"/>
+        <i3dMapping id="fieldGateLeaf" node="0&gt;6|0"/>
+        <i3dMapping id="fieldGateTrigger" node="0&gt;6|4"/>
+        <i3dMapping id="stepStile" node="0&gt;7"/>
+    </i3dMappings>
+</placeable>

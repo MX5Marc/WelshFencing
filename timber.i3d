@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="timber" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="derwen_diffuse.dds"/>
+    <File fileId="3" filename="derwen_normal.dds"/>
+    <File fileId="4" filename="derwen_specular.dds"/>
+    <File fileId="8" filename="gateSteel_diffuse.dds"/>
+    <File fileId="9" filename="gateSteel_normal.dds"/>
+    <File fileId="10" filename="gateSteel_specular.dds"/>
+    <File fileId="14" filename="iron_diffuse.dds"/>
+    <File fileId="15" filename="iron_normal.dds"/>
+    <File fileId="16" filename="iron_specular.dds"/>
+    <File fileId="11" filename="oak_diffuse.dds"/>
+    <File fileId="12" filename="oak_normal.dds"/>
+    <File fileId="13" filename="oak_specular.dds"/>
+    <File fileId="5" filename="$data/shaders/placeableShader.xml"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boundary_mat" materialId="2">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="collision_mat" materialId="1" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="gateSteel_mat" materialId="6">
+      <Texture fileId="8"/>
+      <Normalmap fileId="9"/>
+      <Glossmap fileId="10"/>
+    </Material>
+    <Material name="incline_mat" materialId="3" customShaderId="5" customShaderVariation="vertexOffset">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="iron_mat" materialId="4">
+      <Texture fileId="14"/>
+      <Normalmap fileId="15"/>
+      <Glossmap fileId="16"/>
+    </Material>
+    <Material name="oak_mat" materialId="5">
+      <Texture fileId="11"/>
+      <Normalmap fileId="12"/>
+      <Glossmap fileId="13"/>
+    </Material>
+  </Materials>
+
+
+  <PerInstanceMaterialParameters>
+  </PerInstanceMaterialParameters>
+
+
+  <Shapes externalShapesFile="timber.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="cattleFence" nodeId="51">
+      <TransformGroup name="sound0Post" nodeId="52">
+        <Shape name="sound0PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="53" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="sound0PostWood" shapeId="2" clipDistance="180" nodeId="54" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="sound0Rails" nodeId="55">
+        <Shape name="sound0RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="56" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="sound0RailsWood" shapeId="4" clipDistance="180" nodeId="57" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="sound1Post" nodeId="58">
+        <Shape name="sound1PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="59" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="sound1PostWood" shapeId="5" clipDistance="180" nodeId="60" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="sound1Rails" nodeId="61">
+        <Shape name="sound1RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="62" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="sound1RailsWood" shapeId="6" clipDistance="180" nodeId="63" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="sound2Post" nodeId="64">
+        <Shape name="sound2PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="65" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="sound2PostWood" shapeId="7" clipDistance="180" nodeId="66" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="sound2Rails" nodeId="67">
+        <Shape name="sound2RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="68" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="sound2RailsWood" shapeId="8" clipDistance="180" nodeId="69" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="silver0Post" nodeId="70">
+        <Shape name="silver0PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="71" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="silver0PostWood" shapeId="9" clipDistance="180" nodeId="72" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="silver0Rails" nodeId="73">
+        <Shape name="silver0RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="74" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="silver0RailsWood" shapeId="10" clipDistance="180" nodeId="75" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="silver1Post" nodeId="76">
+        <Shape name="silver1PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="77" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="silver1PostWood" shapeId="11" clipDistance="180" nodeId="78" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="silver1Rails" nodeId="79">
+        <Shape name="silver1RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="80" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="silver1RailsWood" shapeId="12" clipDistance="180" nodeId="81" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="silver2Post" nodeId="82">
+        <Shape name="silver2PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="83" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="silver2PostWood" shapeId="13" clipDistance="180" nodeId="84" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="silver2Rails" nodeId="85">
+        <Shape name="silver2RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="86" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="silver2RailsWood" shapeId="14" clipDistance="180" nodeId="87" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="patched0Post" nodeId="88">
+        <Shape name="patched0PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="89" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="patched0PostWood" shapeId="15" clipDistance="180" nodeId="90" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="patched0Rails" nodeId="91">
+        <Shape name="patched0RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="92" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="patched0RailsWood" shapeId="16" clipDistance="180" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="patched1Post" nodeId="94">
+        <Shape name="patched1PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="95" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="patched1PostWood" shapeId="17" clipDistance="180" nodeId="96" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="patched1Rails" nodeId="97">
+        <Shape name="patched1RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="98" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="patched1RailsWood" shapeId="18" clipDistance="180" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="patched2Post" nodeId="100">
+        <Shape name="patched2PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="101" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="patched2PostWood" shapeId="19" clipDistance="180" nodeId="102" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="patched2Rails" nodeId="103">
+        <Shape name="patched2RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="104" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="patched2RailsWood" shapeId="20" clipDistance="180" nodeId="105" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="breach0Post" nodeId="106">
+        <Shape name="breach0PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="107" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="breach0PostWood" shapeId="21" clipDistance="180" nodeId="108" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="breach0Rails" nodeId="109">
+        <Shape name="breach0RailsWood" shapeId="22" clipDistance="180" nodeId="110" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="breach1Post" nodeId="111">
+        <Shape name="breach1PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="112" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="breach1PostWood" shapeId="23" clipDistance="180" nodeId="113" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="breach1Rails" nodeId="114">
+        <Shape name="breach1RailsWood" shapeId="24" clipDistance="180" nodeId="115" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="breach2Post" nodeId="116">
+        <Shape name="breach2PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="117" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="breach2PostWood" shapeId="25" clipDistance="180" nodeId="118" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="breach2Rails" nodeId="119">
+        <Shape name="breach2RailsWood" shapeId="26" clipDistance="180" nodeId="120" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="failing0Post" nodeId="121">
+        <Shape name="failing0PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="122" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="failing0PostWood" shapeId="27" clipDistance="180" nodeId="123" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="failing0Rails" nodeId="124">
+        <Shape name="failing0RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="125" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="failing0RailsWood" shapeId="28" clipDistance="180" nodeId="126" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="failing1Post" nodeId="127">
+        <Shape name="failing1PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="128" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="failing1PostWood" shapeId="29" clipDistance="180" nodeId="129" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="failing1Rails" nodeId="130">
+        <Shape name="failing1RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="131" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="failing1RailsWood" shapeId="30" clipDistance="180" nodeId="132" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="failing2Post" nodeId="133">
+        <Shape name="failing2PostCol" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="134" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="failing2PostWood" shapeId="31" clipDistance="180" nodeId="135" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="failing2Rails" nodeId="136">
+        <Shape name="failing2RailsCol" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="137" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="failing2RailsWood" shapeId="32" clipDistance="180" nodeId="138" castsShadows="true" receiveShadows="true" materialIds="3"/>
+      </TransformGroup>
+      <TransformGroup name="fieldGate" nodeId="139">
+        <Shape name="fieldGateLeaf" translation="0 0 0.55" shapeId="33" kinematic="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="140" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1">
+          <Shape name="fieldGateSteel" shapeId="34" clipDistance="125" nodeId="141" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        </Shape>
+        <Shape name="fieldGateTimber" shapeId="35" clipDistance="155" nodeId="142" castsShadows="true" receiveShadows="true" materialIds="5"/>
+        <Shape name="fieldGateIronwork" shapeId="36" clipDistance="115" nodeId="143" castsShadows="true" receiveShadows="true" materialIds="6"/>
+        <Shape name="fieldGatePostsCol" shapeId="37" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="144" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="fieldGateTrigger" shapeId="38" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" density="0.0001" nodeId="145" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="gateReturns" shapeId="39" clipDistance="155" nodeId="146" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="stepStile" nodeId="147">
+        <Shape name="stileTimber" shapeId="40" clipDistance="155" nodeId="148" castsShadows="true" receiveShadows="true" materialIds="5"/>
+        <Shape name="stileBolts" shapeId="41" clipDistance="90" nodeId="149" castsShadows="true" receiveShadows="true" materialIds="4"/>
+        <Shape name="stileCol" shapeId="42" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="150" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+        <Shape name="stileReturns" shapeId="43" clipDistance="155" nodeId="151" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

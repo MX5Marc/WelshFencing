@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<l10n>
+    <texts>
+        <text name="input_WF_MATERIAL" text="Switch boundary material"/>
+        <text name="input_WF_UNDO" text="Remove last peg"/>
+        <text name="input_WF_CLEAR" text="Clear remaining line"/>
+        <text name="input_WF_TOOL_OPTION" text="Reel selection or mallet repair"/>
+        <text name="input_WF_ALTER" text="Dismantle or fill an opening"/>
+        <text name="input_WF_INSPECT" text="Inspect a fence or wall"/>
+        <text name="input_WF_DRIVE" text="Start fencing"/>
+        <text name="input_WF_LOAD" text="Load fence posts"/>
+        <text name="input_WF_REPAIR" text="Start fence repair"/>
+        <text name="wf_timber" text="Welsh Post and Rail"/>
+        <text name="wf_timberUse" text="Three-rail timber fence in five conditions, with a field gate and a wooden stile. Repair with the mallet or the DP 200."/>
+        <text name="wf_wall" text="Welsh Stone Walls"/>
+        <text name="wf_wallUse" text="Dry stone wall in six conditions, with a field gate and a wooden stile. Use the mallet and a trailer of stones for repairs."/>
+        <text name="wf_pallet" text="Timber posts (64)"/>
+        <text name="wf_palletUse" text="64 pointed posts for the DP 200 or fencing mallet. Rails and fixings included."/>
+        <text name="wf_posts" text="Fence posts"/>
+        <text name="wf_driver" text="Derwen DP 200"/>
+        <text name="wf_type" text="Post driver"/>
+        <text name="wf_driverUse" text="Load up to 25 posts. Lower the machine and follow the string, or drive beside a damaged fence to repair it."/>
+        <text name="wf_reel" text="Survey reel and pegs"/>
+        <text name="wf_reelUse" text="Mark a timber or stone boundary. Snap to an exposed end, choose a gate or stile and check the swing before placing."/>
+        <text name="wf_mStone" text="stone"/>
+        <text name="wf_mTimber" text="timber"/>
+        <text name="wf_first" text="First peg · %s"/>
+        <text name="wf_continue" text="Add peg · %s · %d bays"/>
+        <text name="wf_switch" text="Switch to %s"/>
+        <text name="wf_undo" text="Remove last peg"/>
+        <text name="wf_clear" text="Clear remaining line"/>
+        <text name="wf_lay" text="Lay next section · %d l"/>
+        <text name="wf_mallet" text="Fencing mallet"/>
+        <text name="wf_malletUse" text="Build at the tall peg. Bring posts within 6 m or a trailer of stones within 10 m. Fit kits, inspect sections and recover materials."/>
+        <text name="wf_gateKit" text="Field gate kit · 5.6 m"/>
+        <text name="wf_gateKitUse" text="One metal field gate, posts and fittings. Lift from the side. Park within 10 m of the marked opening, clear of the swing."/>
+        <text name="wf_stileKit" text="Step stile kit · 2.2 m"/>
+        <text name="wf_stileKitUse" text="One timber crossing with posts, steps and fittings. Lift from the side. Bring within 10 m of the marked opening."/>
+        <text name="wf_pickGate" text="Select field gate · 5.6 m"/>
+        <text name="wf_flipGate" text="Reverse gate swing"/>
+        <text name="wf_pickStile" text="Select step stile · 2.2 m"/>
+        <text name="wf_pickLine" text="Return to ordinary line"/>
+        <text name="wf_markGate" text="Mark gate · hinge this end"/>
+        <text name="wf_markReverse" text="Mark gate · hinge far end"/>
+        <text name="wf_markStile" text="Mark step stile · 2.2 m"/>
+        <text name="wf_fitGate" text="Fit field gate · 1 kit"/>
+        <text name="wf_fitStile" text="Fit step stile · 1 kit"/>
+        <text name="wf_mendWood" text="Repair timber fence"/>
+        <text name="wf_layWood" text="Build timber bay · %d left"/>
+        <text name="wf_setLine" text="Mark a line with the reel first"/>
+        <text name="wf_snapWood" text="Snap to timber end"/>
+        <text name="wf_snapStone" text="Snap to wall end"/>
+        <text name="wf_snapLoop" text="Close at first peg"/>
+        <text name="wf_snapExact" text="%s · exact fit"/>
+        <text name="wf_snapFill" text="%s + %s m of %s"/>
+        <text name="wf_snapShort" text="Opening too narrow"/>
+        <text name="wf_snapUnfit" text="No full bay fits the gap"/>
+        <text name="wf_snapLostShort" text="End changed · check the line"/>
+        <text name="wf_snapLost" text="The end has changed. Check the line and remark it if needed."/>
+        <text name="wf_firstPeg" text="Set a starting peg first."/>
+        <text name="wf_nearPeg" text="Stand by the last peg and face along the opening."/>
+        <text name="wf_crossSlope" text="Opening too steep. Try a gentler stretch."/>
+        <text name="wf_swingGround" text="Ground rises into the crossing. Reverse the gate or choose flatter ground."/>
+        <text name="wf_swingLine" text="The line crosses a gate swing. Reverse the gate or move the line."/>
+        <text name="wf_swingBlocked" text="Stand back. Move vehicles and kits clear of the opening and swing."/>
+        <text name="wf_gatePeg" text="Gate marked. Continue from the far post."/>
+        <text name="wf_stilePeg" text="Stile marked. Continue from the far post."/>
+        <text name="wf_crossUnavailable" text="This crossing is unavailable. Check the installed boundary pack."/>
+        <text name="wf_resurvey" text="Terrain changed. Mark the opening again."/>
+        <text name="wf_needMallet" text="Driver paused. Clear the opening and fit the kit with the mallet."/>
+        <text name="wf_noGateKit" text="Park your 5.6 m gate kit within 10 m of the opening."/>
+        <text name="wf_noStileKit" text="Park your 2.2 m stile kit within 10 m of the opening."/>
+        <text name="wf_gateInstalled" text="Gate fitted. Put the tool away to open it."/>
+        <text name="wf_stileInstalled" text="Step stile fitted."/>
+        <text name="wf_handStock" text="Posts needed · %d. Bring a pallet or parked, inactive DP 200 within 6 m."/>
+        <text name="wf_woodBuilt" text="Timber section built · stock used %d"/>
+        <text name="wf_woodDone" text="Fence complete · final section used %d"/>
+        <text name="wf_woodMended" text="Fence repaired · stock used %d"/>
+        <text name="wf_mend" text="Repair stone wall"/>
+        <text name="wf_drive" text="Start fencing"/>
+        <text name="wf_repair" text="Start fence repair"/>
+        <text name="wf_pauseRepair" text="Stop fence repair"/>
+        <text name="wf_pause" text="Stop fencing"/>
+        <text name="wf_load" text="Load posts · %s/25"/>
+        <text name="wf_chooseStone" text="Stone selected. Build with the mallet."/>
+        <text name="wf_chooseTimber" text="Timber selected. Use the mallet or DP 200."/>
+        <text name="wf_start" text="First peg set. Place the next corner or end."/>
+        <text name="wf_pegged" text="Line ready · %d bays remaining"/>
+        <text name="wf_adjusted" text="End adjusted to fit · %d sections"/>
+        <text name="wf_undone" text="Last peg removed."/>
+        <text name="wf_cleared" text="Unbuilt line cleared."/>
+        <text name="wf_confirm" text="Press again to clear only the unbuilt line."/>
+        <text name="wf_short" text="Move farther from the previous peg."/>
+        <text name="wf_limit" text="Finish this run before adding more pegs."/>
+        <text name="wf_backtrack" text="Undo the last peg before turning back."/>
+        <text name="wf_blocked" text="Check clearance, water and terrain along the section."/>
+        <text name="wf_land" text="The entire section must be on your farm’s land."/>
+        <text name="wf_denied" text="Check the active tool, farm and construction permission."/>
+        <text name="wf_slope" text="Too steep. Try another corner."/>
+        <text name="wf_reach" text="Stand closer to the line."/>
+        <text name="wf_walk" text="Stand beside the next section at the tall peg."/>
+        <text name="wf_empty" text="Use the reel to set a start and end peg first."/>
+        <text name="wf_occupied" text="This section is already fenced. Adjust the line."/>
+        <text name="wf_none" text="No damaged section within reach."/>
+        <text name="wf_wait" text="Fence is synchronising. Try again shortly."/>
+        <text name="wf_changed" text="Line changed. Check the new peg position."/>
+        <text name="wf_walls" text="The wall is unavailable. Check that the mod is installed correctly."/>
+        <text name="wf_stone" text="Park a closed trailer with at least %d l of stones within 10 m."/>
+        <text name="wf_stoneBuilt" text="Wall section built · %d l of stones used"/>
+        <text name="wf_stoneMended" text="Wall section repaired · %d l of stones used"/>
+        <text name="wf_stoneDone" text="Wall complete · final section used %d l"/>
+        <text name="wf_stop" text="Stop beside the pallet to reload."/>
+        <text name="wf_noPallet" text="Park within 6 m of your pallet of timber posts."/>
+        <text name="wf_full" text="The rack is full."/>
+        <text name="wf_transfer" text="Material transfer failed. Check the stock."/>
+        <text name="wf_loaded" text="Rack loaded · %s/25 sets"/>
+        <text name="wf_stock" text="Load posts first. This section needs %d."/>
+        <text name="wf_reload" text="Rack empty. Reload to continue."/>
+        <text name="wf_lower" text="Lower the post driver to work."/>
+        <text name="wf_motor" text="Start the tractor engine."/>
+        <text name="wf_paused" text="Post driver stopped."/>
+        <text name="wf_fixMode" text="Drive slowly beside the damaged fence."/>
+        <text name="wf_go" text="Follow the twine forward from the tall peg."/>
+        <text name="wf_align" text="Line up the mast with the tall peg and drive forward."/>
+        <text name="wf_alterMode" text="Dismantle or fill an opening"/>
+        <text name="wf_backBuild" text="Return to build and repair"/>
+        <text name="wf_alterOn" text="Aim at one section. Right-click for infill options."/>
+        <text name="wf_alterOff" text="Build and repair mode."/>
+        <text name="wf_cutMode" text="Dismantle"/>
+        <text name="wf_aimCut" text="Aim at a section to remove"/>
+        <text name="wf_armCut" text="Click again within 4 seconds to remove this section."/>
+        <text name="wf_confirmCut" text="Confirm removal"/>
+        <text name="wf_removeFence" text="Remove fence • recover %s set"/>
+        <text name="wf_removeWall" text="Remove wall • recover %d L"/>
+        <text name="wf_removeGate" text="Lift gate as a kit"/>
+        <text name="wf_removeStile" text="Lift stile as a kit"/>
+        <text name="wf_postRoom" text="Need room for %s set on a post pallet or idle DP 200 within 6 m."/>
+        <text name="wf_stoneRoom" text="Need room for %d L in a closed stone trailer within 10 m."/>
+        <text name="wf_tookWood" text="Recovered %s set. Right-click to choose infill."/>
+        <text name="wf_tookStone" text="Recovered %d L of stone. Right-click to choose infill."/>
+        <text name="wf_closeGate" text="Close the gate fully before lifting it."/>
+        <text name="wf_kitFailed" text="Kit unavailable. Crossing kept in place."/>
+        <text name="wf_kitLimit" text="No pallet slots available. Crossing kept in place."/>
+        <text name="wf_kitRoom" text="Clear level ground beside the crossing for its kit."/>
+        <text name="wf_liftGate" text="Field gate recovered. Its kit is beside the opening."/>
+        <text name="wf_liftStile" text="Stile recovered. Its kit is beside the opening."/>
+        <text name="wf_gapWood" text="Timber fence"/>
+        <text name="wf_gapStone" text="Stone wall"/>
+        <text name="wf_gapGate" text="Field gate"/>
+        <text name="wf_gapFlip" text="Reversed gate"/>
+        <text name="wf_gapStile" text="Step stile"/>
+        <text name="wf_cycleGap" text="Next • %s"/>
+        <text name="wf_openingSize" text="%s • %.2f m opening%s"/>
+        <text name="wf_plusReturn" text="%s + %d × %s"/>
+        <text name="wf_noFit" text=" (no fit)"/>
+        <text name="wf_aimGap" text="%s • aim at an opening"/>
+        <text name="wf_gapGone" text="Face a nearby marked opening."/>
+        <text name="wf_gapLimit" text="Clear an unused opening guide first."/>
+        <text name="wf_badFit" text="No complete fit. Choose another option or remove another bay."/>
+        <text name="wf_tooNarrow" text="Opening too narrow. Both ends kept fixed."/>
+        <text name="wf_returnWood" text="Crossing fitted. Build %d timber section(s) to finish."/>
+        <text name="wf_returnStone" text="Crossing fitted. Build %d stone section(s) to finish."/>
+        <text name="wf_dismiss" text="Leave open and clear guide"/>
+        <text name="wf_armForget" text="Repeat within 4 seconds to clear only this guide."/>
+        <text name="wf_confirmForget" text="Confirm clearing this guide"/>
+        <text name="wf_forgotten" text="Opening left clear."/>
+        <text name="wf_inspectMode" text="Inspect a fence or wall"/>
+        <text name="wf_inspectOn" text="Inspection · Aim at one bay. Left-click for details."/>
+        <text name="wf_inspectOff" text="Build and repair mode."/>
+        <text name="wf_lookBay" text="Aim at timber or stone"/>
+        <text name="wf_inspection" text="%s · %d%% · %dy %dm wear"/>
+        <text name="wf_healthy" text="Sound"/>
+        <text name="wf_silver" text="Weathered"/>
+        <text name="wf_patch" text="Braced"/>
+        <text name="wf_sag" text="Sagging rails"/>
+        <text name="wf_rails" text="Broken rails"/>
+        <text name="wf_worn" text="Weathered"/>
+        <text name="wf_dipped" text="Dipped"/>
+        <text name="wf_endStone" text="Broken end"/>
+        <text name="wf_crumble" text="Crumbling"/>
+        <text name="wf_breach" text="Breached"/>
+        <text name="wf_noWork" text="No repairs needed"/>
+        <text name="wf_replaceWood" text="Repair · 1 post set"/>
+        <text name="wf_replaceStone" text="Repair · %d L stone"/>
+        <text name="wf_failed" text="Rebuild this bay before relying on it."/>
+        <text name="wf_wearPaused" text="Ageing is paused."/>
+        <text name="wf_untilWear" text="Next change in about %d game months."/>
+        <text name="wf_braceAction" text="Temporary brace · 0.5 set"/>
+        <text name="wf_noBrace" text="Only failing or broken timber can be braced once."/>
+        <text name="wf_braceStock" text="Bring half a post set within 6 m."/>
+        <text name="wf_braced" text="Temporary brace fitted. A full repair is still needed."/>
+        <text name="wf_ageWarning" text="A boundary needs attention. Inspect it with the fencing mallet."/>
+        <text name="wf_speedLabel0" text="Ageing off · change speed"/>
+        <text name="wf_speedLabel1" text="Realistic 1× · change speed"/>
+        <text name="wf_speedLabel3" text="Gameplay 3× · change speed"/>
+        <text name="wf_speedLabel6" text="Accelerated 6× · change speed"/>
+        <text name="wf_speed0" text="Ageing off for all Welsh fences and walls."/>
+        <text name="wf_speed1" text="All Welsh boundaries · realistic ageing 1×."/>
+        <text name="wf_speed3" text="All Welsh boundaries · gameplay ageing 3×."/>
+        <text name="wf_speed6" text="All Welsh boundaries · accelerated ageing 6×."/>
+        <text name="wf_adminOnly" text="Host or server admin only."/>
+        <text name="wf_slow" text="Slow to 5 km/h and realign with the tall peg."/>
+        <text name="wf_complete" text="Timber fence complete."/>
+    </texts>
+</l10n>

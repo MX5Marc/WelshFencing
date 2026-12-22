@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="stepStileKit" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="derwen_diffuse.dds"/>
+    <File fileId="3" filename="derwen_normal.dds"/>
+    <File fileId="4" filename="derwen_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boundary_mat" materialId="2">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="collision_mat" materialId="1" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="stepStileKit.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="stepStileKit_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="9" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1">
+      <Shape name="skid" shapeId="2" clipDistance="115" nodeId="10" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="kit" shapeId="3" clipDistance="115" nodeId="11" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="bearer0" translation="0 0.057 -0.94" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="12" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="bearer1" translation="0 0.057 -0.49" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="13" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="bearer2" translation="0 0.057 0" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="14" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="bearer3" translation="0 0.057 0.49" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="15" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="bearer4" translation="0 0.057 0.94" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="16" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="dynamicMountTrigger" translation="0 0.069 0" shapeId="5" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x20000" nodeId="17" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Shape>
+  </Scene>
+
+</i3D>

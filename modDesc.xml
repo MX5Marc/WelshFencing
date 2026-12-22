@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<modDesc descVersion="116">
+    <author>Derwen Modding</author>
+    <version>1.0.0.0</version>
+    <title>
+        <en>Welsh Fencing &amp; Stone Walls</en>
+        <de>Walisische Zäune &amp; Steinmauern</de>
+        <fr>Clôtures &amp; Murs Gallois</fr>
+    </title>
+    <description>
+        <en><![CDATA[Build a three-rail timber fence or a Welsh dry stone wall. Choose a condition in Construction, from sound to broken, or mark out your own line with the survey reel and pegs.
+
+Drive the Derwen DP 200 along the string to put up a timber fence. For tight corners and stone walls, work on foot with the fencing mallet. Bring a pallet of posts or a trailer of stones. Fit a field gate or a wooden stile with the matching kit.
+
+Each section ages separately. Use the mallet to inspect and repair it, brace failing timber or recover materials as you dismantle a run. Press F1 to see the controls for the tool in your hand.
+
+In single-player, Traffic Courtesy can damage the section you hit with a vehicle. To enable this optional feature, choose a speed under Minimum Accident Speed.]]></en>
+        <de><![CDATA[Baue einen Holzzaun mit drei Riegeln oder eine walisische Trockenmauer. Wähle im Baumodus einen Zustand von neu bis verfallen oder stecke den Verlauf mit Pflöcken und Richtschnur ab.
+
+Fahre mit dem Derwen DP 200 an der Schnur entlang, um einen Holzzaun zu setzen. An engen Ecken und beim Mauerbau arbeitest du zu Fuß mit dem Zaunhammer. Stelle eine Palette mit Pfählen oder einen Anhänger mit Steinen bereit. Mit dem passenden Bausatz kannst du ein Weidetor oder einen Holzüberstieg einbauen.
+
+Jeder Abschnitt altert einzeln. Mit dem Hammer kannst du ihn prüfen und reparieren, einen instabilen Zaun abstützen oder beim Abbau Material zurückgewinnen. F1 zeigt die Steuerung für das aktuelle Werkzeug.
+
+Im Einzelspieler können Unfälle mit dem optionalen Mod Traffic Courtesy den getroffenen Abschnitt beschädigen. Wähle dafür unter „Minimum Accident Speed“ eine Geschwindigkeit aus.]]></de>
+        <fr><![CDATA[Construisez une clôture à trois traverses ou un mur gallois en pierre sèche. Dans le menu Construction, choisissez un état allant de neuf à délabré, ou tracez vous-même le parcours avec le cordeau et les jalons.
+
+Suivez le cordeau avec le Derwen DP 200 pour poser une clôture en bois. Dans les angles étroits et pour les murs, travaillez à pied avec le maillet. Apportez une palette de piquets ou une remorque de pierres. Posez une barrière ou un échalier en bois avec le kit correspondant.
+
+Chaque section vieillit à son rythme. Le maillet permet de l’inspecter et de la réparer, d’étayer une clôture fragilisée ou de récupérer des matériaux au démontage. Appuyez sur F1 pour afficher les commandes de l’outil en main.
+
+En solo, avec le mod facultatif Traffic Courtesy, un véhicule peut endommager la section heurtée. Pour activer les collisions, choisissez une vitesse sous « Minimum Accident Speed ».]]></fr>
+    </description>
+    <iconFilename>icon_welshFencing.dds</iconFilename>
+    <multiplayer supported="true"/>
+    <l10n filenamePrefix="l10n"/>
+    <actions>
+        <action name="WF_MATERIAL" category="ONFOOT"/>
+        <action name="WF_UNDO" category="ONFOOT"/>
+        <action name="WF_CLEAR" category="ONFOOT"/>
+        <action name="WF_TOOL_OPTION" category="ONFOOT"/>
+        <action name="WF_ALTER" category="ONFOOT"/>
+        <action name="WF_INSPECT" category="ONFOOT"/>
+        <action name="WF_DRIVE" category="VEHICLE"/>
+        <action name="WF_LOAD" category="VEHICLE"/>
+        <action name="WF_REPAIR" category="VEHICLE"/>
+    </actions>
+    <inputBinding>
+        <actionBinding action="WF_MATERIAL">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_t"/>
+        </actionBinding>
+        <actionBinding action="WF_UNDO">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_z"/>
+        </actionBinding>
+        <actionBinding action="WF_CLEAR">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_x"/>
+        </actionBinding>
+        <actionBinding action="WF_TOOL_OPTION">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_r"/>
+            <binding device="KB_MOUSE_DEFAULT" input="MOUSE_BUTTON_RIGHT" index="3"/>
+        </actionBinding>
+        <actionBinding action="WF_ALTER">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_g"/>
+        </actionBinding>
+        <actionBinding action="WF_INSPECT">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_i"/>
+        </actionBinding>
+        <actionBinding action="WF_DRIVE">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_b"/>
+        </actionBinding>
+        <actionBinding action="WF_LOAD">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_e"/>
+        </actionBinding>
+        <actionBinding action="WF_REPAIR">
+            <binding device="KB_MOUSE_DEFAULT" input="KEY_rctrl KEY_r"/>
+        </actionBinding>
+    </inputBinding>
+    <extraSourceFiles>
+        <sourceFile filename="LinePlan.lua"/>
+        <sourceFile filename="Materials.lua"/>
+        <sourceFile filename="Fencing.lua"/>
+        <sourceFile filename="Openings.lua"/>
+        <sourceFile filename="Snap.lua"/>
+        <sourceFile filename="KitRecovery.lua"/>
+        <sourceFile filename="Alterations.lua"/>
+        <sourceFile filename="BoundaryEvents.lua"/>
+        <sourceFile filename="Ageing.lua"/>
+        <sourceFile filename="Impacts.lua"/>
+        <sourceFile filename="Inspection.lua"/>
+        <sourceFile filename="Markers.lua"/>
+        <sourceFile filename="SurveySave.lua"/>
+    </extraSourceFiles>
+    <specializations>
+        <specialization name="derwenPostDriver" className="WelshPostDriver" filename="PostDriver.lua"/>
+    </specializations>
+    <vehicleTypes>
+        <type name="dpDriver" parent="implement" filename="$dataS/scripts/vehicles/Vehicle.lua">
+            <specialization name="fillUnit"/>
+            <specialization name="derwenPostDriver"/>
+        </type>
+    </vehicleTypes>
+    <handToolSpecializations>
+        <specialization name="derwenSurvey" className="WelshSurvey" filename="WelshSurvey.lua"/>
+    </handToolSpecializations>
+    <handToolTypes>
+        <type name="surveyReel" parent="base" filename="$dataS/scripts/handTools/HandTool.lua">
+            <specialization name="derwenSurvey"/>
+        </type>
+        <type name="fencingMallet" parent="base" filename="$dataS/scripts/handTools/HandTool.lua">
+            <specialization name="derwenSurvey"/>
+        </type>
+    </handToolTypes>
+    <fillTypes filename="fillTypes.xml"/>
+    <storeItems>
+        <storeItem xmlFilename="timber.xml"/>
+        <storeItem xmlFilename="cleanWall.xml"/>
+        <storeItem xmlFilename="surveyReel.xml"/>
+        <storeItem xmlFilename="fencingMallet.xml"/>
+        <storeItem xmlFilename="dp200.xml"/>
+        <storeItem xmlFilename="postPallet.xml"/>
+        <storeItem xmlFilename="fieldGateKit.xml"/>
+        <storeItem xmlFilename="stepStileKit.xml"/>
+    </storeItems>
+</modDesc>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="postPallet" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="derwen_diffuse.dds"/>
+    <File fileId="3" filename="derwen_normal.dds"/>
+    <File fileId="4" filename="derwen_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boundary_mat" materialId="2">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="collision_mat" materialId="1" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="postPallet.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="postPallet_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="72" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1">
+      <Shape name="bearer" shapeId="2" clipDistance="105" nodeId="73" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood01" shapeId="3" clipDistance="105" nodeId="74" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood02" shapeId="4" clipDistance="105" nodeId="75" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood03" shapeId="5" clipDistance="105" nodeId="76" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood04" shapeId="6" clipDistance="105" nodeId="77" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood05" shapeId="7" clipDistance="105" nodeId="78" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood06" shapeId="8" clipDistance="105" nodeId="79" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood07" shapeId="9" clipDistance="105" nodeId="80" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood08" shapeId="10" clipDistance="105" nodeId="81" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood09" shapeId="11" clipDistance="105" nodeId="82" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood10" shapeId="12" clipDistance="105" nodeId="83" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood11" shapeId="13" clipDistance="105" nodeId="84" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood12" shapeId="14" clipDistance="105" nodeId="85" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood13" shapeId="15" clipDistance="105" nodeId="86" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood14" shapeId="16" clipDistance="105" nodeId="87" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood15" shapeId="17" clipDistance="105" nodeId="88" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood16" shapeId="18" clipDistance="105" nodeId="89" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood17" shapeId="19" clipDistance="105" nodeId="90" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood18" shapeId="20" clipDistance="105" nodeId="91" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood19" shapeId="21" clipDistance="105" nodeId="92" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood20" shapeId="22" clipDistance="105" nodeId="93" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood21" shapeId="23" clipDistance="105" nodeId="94" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood22" shapeId="24" clipDistance="105" nodeId="95" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood23" shapeId="25" clipDistance="105" nodeId="96" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood24" shapeId="26" clipDistance="105" nodeId="97" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood25" shapeId="27" clipDistance="105" nodeId="98" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood26" shapeId="28" clipDistance="105" nodeId="99" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood27" shapeId="29" clipDistance="105" nodeId="100" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood28" shapeId="30" clipDistance="105" nodeId="101" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood29" shapeId="31" clipDistance="105" nodeId="102" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood30" shapeId="32" clipDistance="105" nodeId="103" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood31" shapeId="33" clipDistance="105" nodeId="104" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood32" shapeId="34" clipDistance="105" nodeId="105" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood33" shapeId="35" clipDistance="105" nodeId="106" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood34" shapeId="36" clipDistance="105" nodeId="107" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood35" shapeId="37" clipDistance="105" nodeId="108" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood36" shapeId="38" clipDistance="105" nodeId="109" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood37" shapeId="39" clipDistance="105" nodeId="110" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood38" shapeId="40" clipDistance="105" nodeId="111" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood39" shapeId="41" clipDistance="105" nodeId="112" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood40" shapeId="42" clipDistance="105" nodeId="113" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood41" shapeId="43" clipDistance="105" nodeId="114" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood42" shapeId="44" clipDistance="105" nodeId="115" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood43" shapeId="45" clipDistance="105" nodeId="116" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood44" shapeId="46" clipDistance="105" nodeId="117" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood45" shapeId="47" clipDistance="105" nodeId="118" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood46" shapeId="48" clipDistance="105" nodeId="119" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood47" shapeId="49" clipDistance="105" nodeId="120" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood48" shapeId="50" clipDistance="105" nodeId="121" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood49" shapeId="51" clipDistance="105" nodeId="122" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood50" shapeId="52" clipDistance="105" nodeId="123" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood51" shapeId="53" clipDistance="105" nodeId="124" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood52" shapeId="54" clipDistance="105" nodeId="125" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood53" shapeId="55" clipDistance="105" nodeId="126" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood54" shapeId="56" clipDistance="105" nodeId="127" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood55" shapeId="57" clipDistance="105" nodeId="128" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood56" shapeId="58" clipDistance="105" nodeId="129" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood57" shapeId="59" clipDistance="105" nodeId="130" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood58" shapeId="60" clipDistance="105" nodeId="131" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood59" shapeId="61" clipDistance="105" nodeId="132" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood60" shapeId="62" clipDistance="105" nodeId="133" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood61" shapeId="63" clipDistance="105" nodeId="134" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood62" shapeId="64" clipDistance="105" nodeId="135" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood63" shapeId="65" clipDistance="105" nodeId="136" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="wood64" shapeId="66" clipDistance="105" nodeId="137" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="runner0" translation="-0.457 0.056 0" shapeId="67" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="138" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="runner1" translation="0 0.056 0" shapeId="67" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="139" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="runner2" translation="0.457 0.056 0" shapeId="67" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="140" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="dynamicMountTrigger" translation="0 0.068 0" shapeId="68" kinematic="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x20000" nodeId="141" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+    </Shape>
+  </Scene>
+
+</i3D>

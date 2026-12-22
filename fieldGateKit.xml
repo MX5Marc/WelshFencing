@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vehicle type="pallet">
+    <annotation>Derwen Modding</annotation>
+    <storeData>
+        <name>$l10n_wf_gateKit</name>
+        <functions>
+            <function>$l10n_wf_gateKitUse</function>
+        </functions>
+        <specs>
+            <weight ignore="true"/>
+        </specs>
+        <image>store_gateKit.dds</image>
+        <price>700</price>
+        <allowLeasing>false</allowLeasing>
+        <canBeSold>false</canBeSold>
+        <showInStore>true</showInStore>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <category>pallets palletForestry</category>
+        <shopHeight>0.8</shopHeight>
+    </storeData>
+    <base>
+        <typeDesc>$l10n_wf_gateKit</typeDesc>
+        <filename>fieldGateKit.i3d</filename>
+        <size width="1.46" length="4.80" height="0.6"/>
+        <canBeReset>false</canBeReset>
+        <components maxMass="298">
+            <component centerOfMass="0 0.245 0" solverIterationCount="10" mass="72"/>
+        </components>
+        <showInVehicleMenu>false</showInVehicleMenu>
+        <mapHotspot available="false"/>
+        <input allowed="false"/>
+    </base>
+    <pallet fillUnitIndex="1" node="skid">
+        <content>
+            <object node="kit" useAsTensionBeltMesh="true" tensionBeltNode="fieldGateKit_component1"/>
+        </content>
+        <sounds>
+            <unload template="palletsFillWood"/>
+        </sounds>
+    </pallet>
+    <fillUnit>
+        <fillUnitConfigurations>
+            <fillUnitConfiguration>
+                <fillUnits removeVehicleIfEmpty="true" removeVehicleThreshold="0.01">
+                    <fillUnit unitTextOverride="$l10n_unit_pieces" fillTypes="WF_GATEKIT" uiPrecision="3" capacity="1" startFillType="WF_GATEKIT" startFillLevel="1" ignoreFillLimit="true" synchronizeFullFillLevel="true"/>
+                </fillUnits>
+            </fillUnitConfiguration>
+        </fillUnitConfigurations>
+    </fillUnit>
+    <dynamicMount triggerNode="dynamicMountTrigger" triggerForceAcceleration="6" jointTransY="0.1" jointLimitToRotY="true"/>
+    <i3dMappings>
+        <i3dMapping id="skid" node="0&gt;0"/>
+        <i3dMapping id="kit" node="0&gt;1"/>
+        <i3dMapping id="dynamicMountTrigger" node="0&gt;10"/>
+        <i3dMapping id="fieldGateKit_component1" node="0&gt;"/>
+    </i3dMappings>
+</vehicle>

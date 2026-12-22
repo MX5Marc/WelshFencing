@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="markers" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="derwen_diffuse.dds"/>
+    <File fileId="2" filename="derwen_normal.dds"/>
+    <File fileId="3" filename="derwen_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boundary_mat" materialId="1">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="markers.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="surveyLine" nodeId="7">
+      <Shape name="peg" shapeId="1" clipDistance="110" nodeId="8" castsShadows="true" receiveShadows="true" materialIds="1"/>
+      <Shape name="twine" shapeId="2" clipDistance="85" nodeId="9" castsShadows="true" receiveShadows="true" materialIds="1"/>
+      <Shape name="gateGuide" shapeId="3" clipDistance="100" nodeId="10" castsShadows="true" receiveShadows="true" materialIds="1"/>
+      <Shape name="stileGuide" shapeId="4" clipDistance="100" nodeId="11" castsShadows="true" receiveShadows="true" materialIds="1"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>

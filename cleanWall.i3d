@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<i3D xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" name="cleanWall.i3d" version="1.6" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="10.0.14" />
+  </Asset>
+  <Files>
+    <File fileId="5" filename="$data/shaders/placeableShader.xml" />
+    <File fileId="8" filename="iron_diffuse.dds" />
+    <File fileId="9" filename="iron_normal.dds" />
+    <File fileId="10" filename="iron_specular.dds" />
+    <File fileId="11" filename="oak_diffuse.dds" />
+    <File fileId="12" filename="oak_normal.dds" />
+    <File fileId="13" filename="oak_specular.dds" />
+    <File fileId="2" filename="slate_diffuse.dds" />
+    <File fileId="3" filename="slate_normal.dds" />
+    <File fileId="4" filename="slate_specular.dds" />
+    <File fileId="14" filename="gateSteel_diffuse.dds" />
+    <File fileId="15" filename="gateSteel_normal.dds" />
+    <File fileId="16" filename="gateSteel_specular.dds" />
+  </Files>
+  <Materials>
+    <Material name="collision_mat" materialId="6" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+    <Material name="iron_mat" materialId="7">
+      <Texture fileId="8" />
+      <Normalmap fileId="9" />
+      <Glossmap fileId="10" />
+    </Material>
+    <Material name="oak_mat" materialId="8">
+      <Texture fileId="11" />
+      <Normalmap fileId="12" />
+      <Glossmap fileId="13" />
+    </Material>
+    <Material name="stone_mat" materialId="5" customShaderId="5" customShaderVariation="vertexOffset">
+      <Texture fileId="2" />
+      <Normalmap fileId="3" />
+      <Glossmap fileId="4" />
+    </Material>
+    <Material name="gateSteel_mat" materialId="9">
+      <Texture fileId="14" />
+      <Normalmap fileId="15" />
+      <Glossmap fileId="16" />
+    </Material>
+  </Materials>
+  <PerInstanceMaterialParameters>
+  </PerInstanceMaterialParameters>
+  <Shapes externalShapesFile="welshStoneWalls.i3d.shapes">
+  </Shapes>
+  <Scene>
+    <TransformGroup name="panels" nodeId="1">
+      <TransformGroup name="cleanWall" nodeId="31">
+        <Shape name="col" shapeId="1" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="32" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="stone" shapeId="2" clipDistance="160" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="5" />
+      </TransformGroup>
+      <TransformGroup name="roundwall" nodeId="34">
+        <Shape name="col" shapeId="3" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="35" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="stone" shapeId="4" clipDistance="160" nodeId="36" castsShadows="true" receiveShadows="true" materialIds="5" />
+      </TransformGroup>
+      <TransformGroup name="brokenMid" nodeId="37">
+        <Shape name="col" shapeId="5" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="38" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="stone" shapeId="6" clipDistance="160" nodeId="39" castsShadows="true" receiveShadows="true" materialIds="5" />
+      </TransformGroup>
+      <TransformGroup name="brokenEndMid" nodeId="40">
+        <Shape name="col" shapeId="7" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="41" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="stone" shapeId="8" clipDistance="160" nodeId="42" castsShadows="true" receiveShadows="true" materialIds="5" />
+      </TransformGroup>
+      <TransformGroup name="brokenEnd" nodeId="43">
+        <Shape name="col" shapeId="9" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="44" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="stone" shapeId="10" clipDistance="160" nodeId="45" castsShadows="true" receiveShadows="true" materialIds="5" />
+      </TransformGroup>
+      <TransformGroup name="splitWall" nodeId="46">
+        <Shape name="col" shapeId="11" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="47" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="stone" shapeId="12" clipDistance="160" nodeId="48" castsShadows="true" receiveShadows="true" materialIds="5" />
+      </TransformGroup>
+      <TransformGroup name="fieldGate" nodeId="49">
+        <Shape name="fieldGateLeafCol" translation="0 0 0.55" shapeId="13" kinematic="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="50" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6">
+          <Shape name="fieldGateSteel" shapeId="14" clipDistance="120" nodeId="51" castsShadows="true" receiveShadows="true" materialIds="9" />
+        </Shape>
+        <Shape name="fieldGateTimber" shapeId="15" clipDistance="120" nodeId="52" castsShadows="true" receiveShadows="true" materialIds="8" />
+        <Shape name="fieldGateIronwork" shapeId="16" clipDistance="120" nodeId="53" castsShadows="true" receiveShadows="true" materialIds="9" />
+        <Shape name="fieldGatePostsCol" shapeId="17" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="54" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+        <Shape name="fieldGateTrigger" shapeId="18" static="true" trigger="true" collisionFilterGroup="0x20000000" collisionFilterMask="0x100000" density="0.0001" nodeId="55" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+      </TransformGroup>
+      <TransformGroup name="stepStile" nodeId="56">
+        <Shape name="stileTimber" shapeId="19" clipDistance="120" nodeId="57" castsShadows="true" receiveShadows="true" materialIds="8" />
+        <Shape name="stileBolts" shapeId="20" clipDistance="120" nodeId="58" castsShadows="true" receiveShadows="true" materialIds="7" />
+        <Shape name="stileCol" shapeId="21" static="true" collisionFilterGroup="0x3e" collisionFilterMask="0xfffffbff" density="0.0001" nodeId="59" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="6" />
+      </TransformGroup>
+    </TransformGroup>
+  </Scene>
+</i3D>

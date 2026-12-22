@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<l10n>
+    <texts>
+        <text name="input_WF_MATERIAL" text="Zaunmaterial wechseln"/>
+        <text name="input_WF_UNDO" text="Letzten Pflock entfernen"/>
+        <text name="input_WF_CLEAR" text="Restliche Schnur entfernen"/>
+        <text name="input_WF_TOOL_OPTION" text="Auswahl an der Schnur oder Reparatur mit dem Hammer"/>
+        <text name="input_WF_ALTER" text="Abbauen oder Lücke schließen"/>
+        <text name="input_WF_INSPECT" text="Zaun oder Mauer prüfen"/>
+        <text name="input_WF_DRIVE" text="Zaunbau starten"/>
+        <text name="input_WF_LOAD" text="Zaunpfähle laden"/>
+        <text name="input_WF_REPAIR" text="Zaunreparatur starten"/>
+        <text name="wf_timber" text="Walisischer Holzzaun"/>
+        <text name="wf_timberUse" text="Drei Riegel in fünf Zuständen, Weidetor und Überstieg. Mit Holzhammer oder DP 200 reparieren."/>
+        <text name="wf_wall" text="Walisische Steinmauern"/>
+        <text name="wf_wallUse" text="Trockenmauer in sechs Zuständen mit Weidetor und Holzüberstieg. Zur Reparatur brauchst du den Hammer und einen Anhänger mit Steinen."/>
+        <text name="wf_pallet" text="Zaunpfähle (64)"/>
+        <text name="wf_palletUse" text="64 angespitzte Pfähle für den DP 200 oder den Holzhammer. Riegel und Beschläge enthalten."/>
+        <text name="wf_posts" text="Zaunpfähle"/>
+        <text name="wf_driver" text="Derwen DP 200"/>
+        <text name="wf_type" text="Pfahlramme"/>
+        <text name="wf_driverUse" text="Bis zu 25 Pfähle laden. Gerät absenken und der Schnur folgen oder zur Reparatur neben dem Zaun fahren."/>
+        <text name="wf_reel" text="Messschnur mit Pflöcken"/>
+        <text name="wf_reelUse" text="Zaun oder Mauer abstecken. An einem freien Ende einrasten, Tor oder Überstieg wählen und die Öffnungsrichtung prüfen."/>
+        <text name="wf_mStone" text="Stein"/>
+        <text name="wf_mTimber" text="Holz"/>
+        <text name="wf_first" text="Erster Pflock · %s"/>
+        <text name="wf_continue" text="Pflock setzen · %s · %d Felder"/>
+        <text name="wf_switch" text="Zu %s wechseln"/>
+        <text name="wf_undo" text="Letzten Pflock entfernen"/>
+        <text name="wf_clear" text="Restliche Schnur entfernen"/>
+        <text name="wf_lay" text="Abschnitt bauen · %d l"/>
+        <text name="wf_mallet" text="Zaunhammer"/>
+        <text name="wf_malletUse" text="Am hohen Pflock bauen. Pfähle in 6 m oder Steine im Anhänger in 10 m Entfernung bereitstellen. Bausätze einbauen, Abschnitte prüfen und Material bergen."/>
+        <text name="wf_gateKit" text="Weidetor-Bausatz · 5,6 m"/>
+        <text name="wf_gateKitUse" text="Ein Weidetor aus Metall mit Pfosten und Beschlägen. Seitlich anheben. Bis 10 m von der Öffnung abstellen und Schwenkbereich freihalten."/>
+        <text name="wf_stileKit" text="Überstieg-Bausatz · 2,2 m"/>
+        <text name="wf_stileKitUse" text="Ein Überstieg aus Holz mit Pfosten, Stufen und Beschlägen. Seitlich anheben und im Umkreis von 10 m abstellen."/>
+        <text name="wf_pickGate" text="Weidetor wählen · 5,6 m"/>
+        <text name="wf_flipGate" text="Öffnungsrichtung umkehren"/>
+        <text name="wf_pickStile" text="Überstieg wählen · 2,2 m"/>
+        <text name="wf_pickLine" text="Zurück zur Schnur"/>
+        <text name="wf_markGate" text="Tor markieren · Scharnier hier"/>
+        <text name="wf_markReverse" text="Tor markieren · Scharnier gegenüber"/>
+        <text name="wf_markStile" text="Überstieg markieren · 2,2 m"/>
+        <text name="wf_fitGate" text="Weidetor einbauen · 1 Bausatz"/>
+        <text name="wf_fitStile" text="Überstieg einbauen · 1 Bausatz"/>
+        <text name="wf_mendWood" text="Holzzaun reparieren"/>
+        <text name="wf_layWood" text="Holzfeld bauen · %d übrig"/>
+        <text name="wf_setLine" text="Erst eine Schnur spannen"/>
+        <text name="wf_snapWood" text="Am Zaunende einrasten"/>
+        <text name="wf_snapStone" text="Am Mauerende einrasten"/>
+        <text name="wf_snapLoop" text="Am Startpflock schließen"/>
+        <text name="wf_snapExact" text="%s · passt genau"/>
+        <text name="wf_snapFill" text="%s + %s m %s"/>
+        <text name="wf_snapShort" text="Öffnung zu schmal"/>
+        <text name="wf_snapUnfit" text="Kein passendes Feld"/>
+        <text name="wf_snapLostShort" text="Ende geändert · Schnur prüfen"/>
+        <text name="wf_snapLost" text="Das Ende hat sich geändert. Schnur prüfen und bei Bedarf neu setzen."/>
+        <text name="wf_firstPeg" text="Zuerst einen Startpflock setzen."/>
+        <text name="wf_nearPeg" text="Am letzten Pflock in Richtung der Öffnung blicken."/>
+        <text name="wf_crossSlope" text="Öffnung zu steil. Flachere Stelle wählen."/>
+        <text name="wf_swingGround" text="Boden im Weg. Tor umkehren oder ebenere Stelle wählen."/>
+        <text name="wf_swingLine" text="Die Linie kreuzt den Schwenkbereich. Tor umdrehen oder Linie versetzen."/>
+        <text name="wf_swingBlocked" text="Zurücktreten. Fahrzeuge und Bausätze aus dem Schwenkbereich bewegen."/>
+        <text name="wf_gatePeg" text="Tor markiert. Am anderen Pfosten fortfahren."/>
+        <text name="wf_stilePeg" text="Überstieg markiert. Am anderen Pfosten fortfahren."/>
+        <text name="wf_crossUnavailable" text="Durchgang nicht verfügbar. Zaunpaket prüfen."/>
+        <text name="wf_resurvey" text="Gelände geändert. Öffnung neu abstecken."/>
+        <text name="wf_needMallet" text="Ramme pausiert. Öffnung räumen und Bausatz mit dem Hammer einbauen."/>
+        <text name="wf_noGateKit" text="Eigenen Torbausatz (5,6 m) im Umkreis von 10 m abstellen."/>
+        <text name="wf_noStileKit" text="Eigenen Überstieg (2,2 m) im Umkreis von 10 m abstellen."/>
+        <text name="wf_gateInstalled" text="Tor eingebaut. Werkzeug zum Öffnen weglegen."/>
+        <text name="wf_stileInstalled" text="Überstieg eingebaut."/>
+        <text name="wf_handStock" text="Benötigte Pfähle · %d. Palette oder abgestellten DP 200 auf 6 m heranbringen."/>
+        <text name="wf_woodBuilt" text="Zaunfeld gebaut · Verbrauch %d"/>
+        <text name="wf_woodDone" text="Zaun fertig · letztes Feld verbrauchte %d"/>
+        <text name="wf_woodMended" text="Zaun repariert · Verbrauch %d"/>
+        <text name="wf_mend" text="Steinmauer reparieren"/>
+        <text name="wf_drive" text="Zaunbau starten"/>
+        <text name="wf_repair" text="Zaunreparatur starten"/>
+        <text name="wf_pauseRepair" text="Zaunreparatur beenden"/>
+        <text name="wf_pause" text="Zaunbau beenden"/>
+        <text name="wf_load" text="Pfähle laden · %s/25"/>
+        <text name="wf_chooseStone" text="Stein gewählt. Mit dem Hammer bauen."/>
+        <text name="wf_chooseTimber" text="Holz gewählt. Hammer oder DP 200 verwenden."/>
+        <text name="wf_start" text="Erster Pflock gesetzt. Nächste Ecke oder Ende markieren."/>
+        <text name="wf_pegged" text="Schnur gespannt · %d Felder übrig"/>
+        <text name="wf_adjusted" text="Ende angepasst · %d Abschnitte"/>
+        <text name="wf_undone" text="Letzter Pflock entfernt."/>
+        <text name="wf_cleared" text="Übrige Schnur entfernt."/>
+        <text name="wf_confirm" text="Erneut drücken, um die übrige Schnur zu entfernen."/>
+        <text name="wf_short" text="Weiter vom letzten Pflock weggehen."/>
+        <text name="wf_limit" text="Vor weiteren Pflöcken diese Strecke abschließen."/>
+        <text name="wf_backtrack" text="Vor dem Umkehren den letzten Pflock entfernen."/>
+        <text name="wf_blocked" text="Platz, Wasser und Gelände am Abschnitt prüfen."/>
+        <text name="wf_land" text="Der ganze Abschnitt muss auf deinem Land liegen."/>
+        <text name="wf_denied" text="Aktives Gerät, Hof und Bauberechtigung prüfen."/>
+        <text name="wf_slope" text="Zu steil. Eine weitere Ecke abstecken."/>
+        <text name="wf_reach" text="Näher an die Schnur gehen."/>
+        <text name="wf_walk" text="Neben den nächsten Abschnitt am hohen Pflock stellen."/>
+        <text name="wf_empty" text="Mit der Schnur zuerst Anfang und Ende markieren."/>
+        <text name="wf_occupied" text="Hier steht schon ein Zaun. Schnur anpassen."/>
+        <text name="wf_none" text="Kein beschädigter Abschnitt in Reichweite."/>
+        <text name="wf_wait" text="Zaun wird synchronisiert. Gleich erneut versuchen."/>
+        <text name="wf_changed" text="Strecke geändert. Pflockposition prüfen."/>
+        <text name="wf_walls" text="Die Mauer ist nicht verfügbar. Prüfe die Installation der Mod."/>
+        <text name="wf_stone" text="Geschlossenen Anhänger mit mindestens %d l Steinen im Umkreis von 10 m abstellen."/>
+        <text name="wf_stoneBuilt" text="Mauerabschnitt gebaut · %d l Steine verbraucht"/>
+        <text name="wf_stoneMended" text="Mauerabschnitt repariert · %d l Steine verbraucht"/>
+        <text name="wf_stoneDone" text="Mauer fertig · letzter Abschnitt %d l"/>
+        <text name="wf_stop" text="Zum Beladen neben der Palette anhalten."/>
+        <text name="wf_noPallet" text="Im Umkreis von 6 m um die eigene Pfahlpalette anhalten."/>
+        <text name="wf_full" text="Das Magazin ist voll."/>
+        <text name="wf_transfer" text="Materialtransfer fehlgeschlagen. Bestand prüfen."/>
+        <text name="wf_loaded" text="Magazin beladen · %s/25 Sätze"/>
+        <text name="wf_stock" text="Pfähle laden. Dieser Abschnitt benötigt %d."/>
+        <text name="wf_reload" text="Magazin leer. Zum Fortfahren nachladen."/>
+        <text name="wf_lower" text="Pfahlramme zum Arbeiten absenken."/>
+        <text name="wf_motor" text="Traktormotor starten."/>
+        <text name="wf_paused" text="Pfahlramme angehalten."/>
+        <text name="wf_fixMode" text="Langsam am beschädigten Zaun entlangfahren."/>
+        <text name="wf_go" text="Vom hohen Pflock vorwärts der Schnur folgen."/>
+        <text name="wf_align" text="Mast am hohen Pflock ausrichten und vorwärtsfahren."/>
+        <text name="wf_alterMode" text="Abbauen oder Lücke schließen"/>
+        <text name="wf_backBuild" text="Bauen und reparieren"/>
+        <text name="wf_alterOn" text="Auf ein Feld zielen. Rechtsklick für die Füllung."/>
+        <text name="wf_alterOff" text="Bauen und reparieren."/>
+        <text name="wf_cutMode" text="Abbauen"/>
+        <text name="wf_aimCut" text="Auf ein Feld zum Abbau zielen"/>
+        <text name="wf_armCut" text="Zum Abbauen in 4 Sekunden erneut klicken."/>
+        <text name="wf_confirmCut" text="Abbau bestätigen"/>
+        <text name="wf_removeFence" text="Zaun abbauen • %s Satz bergen"/>
+        <text name="wf_removeWall" text="Mauer abbauen • %d l bergen"/>
+        <text name="wf_removeGate" text="Tor als Bausatz bergen"/>
+        <text name="wf_removeStile" text="Überstieg als Bausatz bergen"/>
+        <text name="wf_postRoom" text="Platz für %s Satz auf Palette oder in inaktivem DP 200 in 6 m nötig."/>
+        <text name="wf_stoneRoom" text="Platz für %d l in geschlossenem Steinanhänger in 10 m nötig."/>
+        <text name="wf_tookWood" text="%s Pfahlsatz geborgen. Rechtsklick für Füllung."/>
+        <text name="wf_tookStone" text="%d l Stein geborgen. Rechtsklick für Füllung."/>
+        <text name="wf_closeGate" text="Tor vor dem Ausbau ganz schließen."/>
+        <text name="wf_kitFailed" text="Bausatz nicht verfügbar. Durchgang bleibt stehen."/>
+        <text name="wf_kitLimit" text="Kein Platz für eine weitere Palette. Durchgang bleibt stehen."/>
+        <text name="wf_kitRoom" text="Neben dem Durchgang eine ebene Fläche freihalten."/>
+        <text name="wf_liftGate" text="Weidetor geborgen. Bausatz neben der Lücke."/>
+        <text name="wf_liftStile" text="Überstieg geborgen. Bausatz neben der Lücke."/>
+        <text name="wf_gapWood" text="Holzzaun"/>
+        <text name="wf_gapStone" text="Steinmauer"/>
+        <text name="wf_gapGate" text="Weidetor"/>
+        <text name="wf_gapFlip" text="Tor umgekehrt"/>
+        <text name="wf_gapStile" text="Überstieg"/>
+        <text name="wf_cycleGap" text="Weiter • %s"/>
+        <text name="wf_openingSize" text="%s • %.2f m Lücke%s"/>
+        <text name="wf_plusReturn" text="%s + %d × %s"/>
+        <text name="wf_noFit" text=" (passt nicht)"/>
+        <text name="wf_aimGap" text="%s • auf eine Lücke zielen"/>
+        <text name="wf_gapGone" text="Einer nahen markierten Lücke zuwenden."/>
+        <text name="wf_gapLimit" text="Zuerst eine ungenutzte Markierung entfernen."/>
+        <text name="wf_badFit" text="Passt nicht. Andere Füllung wählen oder ein weiteres Feld abbauen."/>
+        <text name="wf_tooNarrow" text="Lücke zu schmal. Beide Enden bleiben stehen."/>
+        <text name="wf_returnWood" text="Durchgang montiert. Noch %d Holzfelder bauen."/>
+        <text name="wf_returnStone" text="Durchgang montiert. Noch %d Mauerfelder bauen."/>
+        <text name="wf_dismiss" text="Offen lassen und Markierung entfernen"/>
+        <text name="wf_armForget" text="In 4 Sekunden wiederholen, um nur diese Markierung zu entfernen."/>
+        <text name="wf_confirmForget" text="Markierung entfernen bestätigen"/>
+        <text name="wf_forgotten" text="Lücke bleibt offen."/>
+        <text name="wf_inspectMode" text="Zaun oder Mauer prüfen"/>
+        <text name="wf_inspectOn" text="Prüfung · Ein Feld anvisieren. Linksklick für Details."/>
+        <text name="wf_inspectOff" text="Bauen und reparieren."/>
+        <text name="wf_lookBay" text="Holz oder Stein anvisieren"/>
+        <text name="wf_inspection" text="%s · %d%% · %d J. %d Mon. Alter"/>
+        <text name="wf_healthy" text="Intakt"/>
+        <text name="wf_silver" text="Vergraut"/>
+        <text name="wf_patch" text="Abgestützt"/>
+        <text name="wf_sag" text="Durchhängende Riegel"/>
+        <text name="wf_rails" text="Gebrochene Riegel"/>
+        <text name="wf_worn" text="Verwittert"/>
+        <text name="wf_dipped" text="Abgesackt"/>
+        <text name="wf_endStone" text="Bruchkante"/>
+        <text name="wf_crumble" text="Bröckelnd"/>
+        <text name="wf_breach" text="Lücke"/>
+        <text name="wf_noWork" text="Keine Reparatur nötig"/>
+        <text name="wf_replaceWood" text="Reparieren · 1 Pfahlsatz"/>
+        <text name="wf_replaceStone" text="Reparieren · %d l Steine"/>
+        <text name="wf_failed" text="Dieses Feld sollte erneuert werden."/>
+        <text name="wf_wearPaused" text="Alterung pausiert."/>
+        <text name="wf_untilWear" text="Nächste Änderung in ca. %d Spielmonaten."/>
+        <text name="wf_braceAction" text="Provisorisch stützen · 0,5 Satz"/>
+        <text name="wf_noBrace" text="Nur schadhaftes Holz lässt sich einmal abstützen."/>
+        <text name="wf_braceStock" text="Einen halben Pfahlsatz auf 6 m heranbringen."/>
+        <text name="wf_braced" text="Provisorisch gestützt. Vollständige Reparatur bleibt nötig."/>
+        <text name="wf_ageWarning" text="Eine Einfriedung braucht Pflege. Mit dem Zaunhammer prüfen."/>
+        <text name="wf_speedLabel0" text="Alterung aus · Tempo ändern"/>
+        <text name="wf_speedLabel1" text="Realistisch 1× · Tempo ändern"/>
+        <text name="wf_speedLabel3" text="Spiel 3× · Tempo ändern"/>
+        <text name="wf_speedLabel6" text="Schnell 6× · Tempo ändern"/>
+        <text name="wf_speed0" text="Alterung aller walisischen Zäune und Mauern aus."/>
+        <text name="wf_speed1" text="Alle walisischen Einfriedungen · realistisch 1×."/>
+        <text name="wf_speed3" text="Alle walisischen Einfriedungen · Spiel 3×."/>
+        <text name="wf_speed6" text="Alle walisischen Einfriedungen · schnell 6×."/>
+        <text name="wf_adminOnly" text="Nur für Host oder Serveradmin."/>
+        <text name="wf_slow" text="Auf 5 km/h abbremsen und am hohen Pflock ausrichten."/>
+        <text name="wf_complete" text="Holzzaun fertig."/>
+    </texts>
+</l10n>

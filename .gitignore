@@ -1,0 +1,10 @@
+/dist/
+/TestResults/
+/*.zip
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.swp
+.env
+.env.*

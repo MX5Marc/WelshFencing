@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="dp200" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="2" filename="derwen_diffuse.dds"/>
+    <File fileId="3" filename="derwen_normal.dds"/>
+    <File fileId="4" filename="derwen_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boundary_mat" materialId="2">
+      <Texture fileId="2"/>
+      <Normalmap fileId="3"/>
+      <Glossmap fileId="4"/>
+    </Material>
+    <Material name="collision_mat" materialId="1" diffuseColor="0.501961 0.501961 0.501961 1">
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="dp200.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <Shape name="dp200_component1" shapeId="1" dynamic="true" compound="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="14" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1">
+      <Shape name="leg0" translation="-0.8 0.087 -0.181" shapeId="2" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="15" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="leg1" translation="1 0.087 -0.181" shapeId="2" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="16" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="towerCollider" shapeId="3" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="17" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="trayCollider" shapeId="4" compoundChild="true" collisionFilterGroup="0x10004" collisionFilterMask="0xfe3ffb83" staticFriction="1" dynamicFriction="1" density="0.0001" nodeId="18" castsShadows="false" receiveShadows="false" nonRenderable="true" materialIds="1"/>
+      <Shape name="gantry" shapeId="5" clipDistance="230" nodeId="19" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="dropWeight" shapeId="6" clipDistance="190" nodeId="20" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="cap" shapeId="7" clipDistance="190" nodeId="21" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="liftCable" translation="-0.46 3.071 -0.82" scale="1 0.32 1" shapeId="8" clipDistance="95" nodeId="22" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <Shape name="readyPost" shapeId="9" visibility="false" clipDistance="140" nodeId="23" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      <TransformGroup name="postRack" nodeId="24">
+        <Shape name="rack01" translation="0.312 0.441 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="25" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack02" translation="0.442 0.441 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="26" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack03" translation="0.572 0.441 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="27" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack04" translation="0.702 0.441 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="28" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack05" translation="0.832 0.441 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="29" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack06" translation="0.312 0.522 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="30" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack07" translation="0.442 0.522 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="31" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack08" translation="0.572 0.522 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="32" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack09" translation="0.702 0.522 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="33" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack10" translation="0.832 0.522 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="34" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack11" translation="0.312 0.603 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="35" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack12" translation="0.442 0.603 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="36" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack13" translation="0.572 0.603 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="37" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack14" translation="0.702 0.603 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="38" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack15" translation="0.832 0.603 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="39" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack16" translation="0.312 0.684 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="40" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack17" translation="0.442 0.684 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="41" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack18" translation="0.572 0.684 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="42" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack19" translation="0.702 0.684 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="43" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack20" translation="0.832 0.684 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="44" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack21" translation="0.312 0.765 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="45" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack22" translation="0.442 0.765 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="46" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack23" translation="0.572 0.765 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="47" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack24" translation="0.702 0.765 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="48" castsShadows="true" receiveShadows="true" materialIds="2"/>
+        <Shape name="rack25" translation="0.832 0.765 -0.281" shapeId="10" visibility="false" clipDistance="140" nodeId="49" castsShadows="true" receiveShadows="true" materialIds="2"/>
+      </TransformGroup>
+      <TransformGroup name="station" translation="-0.46 0 -0.797" nodeId="50"/>
+      <TransformGroup name="attacherJoint" translation="0 0.493 0.635" rotation="0 90 0" nodeId="51"/>
+      <TransformGroup name="topReferenceNode" translation="0 1.092 0.634" nodeId="52"/>
+      <TransformGroup name="hydraulicIn" translation="-0.139 0.959 0.48" nodeId="53"/>
+      <TransformGroup name="hydraulicOut" translation="-0.097 0.959 0.48" nodeId="54"/>
+    </Shape>
+  </Scene>
+
+</i3D>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<handTool type="fencingMallet">
+    <annotation>Derwen Modding</annotation>
+    <storeData>
+        <name>$l10n_wf_mallet</name>
+        <functions>
+            <function>$l10n_wf_malletUse</function>
+        </functions>
+        <image>store_mallet.dds</image>
+        <price>65</price>
+        <lifetime>1000</lifetime>
+        <dailyUpkeep>0</dailyUpkeep>
+        <showInStore>true</showInStore>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>HANDTOOL</species>
+        <category>handtoolsMisc</category>
+        <canBeSold>true</canBeSold>
+    </storeData>
+    <base>
+        <filename>fencingMallet.i3d</filename>
+        <typeDesc>$l10n_wf_mallet</typeDesc>
+        <graphics node="graphics" lockFirstPerson="true"/>
+        <handNode node="handNode"/>
+        <firstPersonNode node="firstPersonNode"/>
+    </base>
+    <bob>
+        <node node="graphics"/>
+    </bob>
+    <i3dMappings>
+        <i3dMapping id="graphics" node="0&gt;0"/>
+        <i3dMapping id="strikePivot" node="0&gt;0|0"/>
+        <i3dMapping id="handNode" node="0&gt;1"/>
+        <i3dMapping id="firstPersonNode" node="0&gt;2"/>
+    </i3dMappings>
+</handTool>

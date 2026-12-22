@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="fencingMallet" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="i3dConverter" version="1.0"/>
+  </Asset>
+
+  <Files>
+    <File fileId="1" filename="derwen_diffuse.dds"/>
+    <File fileId="2" filename="derwen_normal.dds"/>
+    <File fileId="3" filename="derwen_specular.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="boundary_mat" materialId="1">
+      <Texture fileId="1"/>
+      <Normalmap fileId="2"/>
+      <Glossmap fileId="3"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="fencingMallet.i3d.shapes">
+  </Shapes>
+
+  <Scene>
+    <TransformGroup name="fencingMallet" nodeId="4">
+      <TransformGroup name="graphics" nodeId="5">
+        <TransformGroup name="strikePivot" translation="0 -0.038 0" nodeId="6">
+          <Shape name="malletHeadAndHaft" translation="0 0.038 0" shapeId="1" clipDistance="50" nodeId="7" castsShadows="true" receiveShadows="true" materialIds="1"/>
+        </TransformGroup>
+      </TransformGroup>
+      <TransformGroup name="handNode" translation="-0.057 0.044 -0.085" rotation="-135.81 74.229 109.995" nodeId="8"/>
+      <TransformGroup name="firstPersonNode" translation="0.247 0.323 -0.633" nodeId="9"/>
+    </TransformGroup>
+  </Scene>
+
+</i3D>
